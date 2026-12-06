@@ -13,6 +13,7 @@ import {
 import { setSoundEnabled, play } from './lib/sound'
 import { ACHIEVEMENTS, addXp, checkAchievements, type AchievementDef } from './lib/learning'
 import { levelInfo } from './lib/stats'
+import { ensureBuiltinPacks, forgetBuiltinPacks } from './lib/builtin'
 import type {
   ExamSet,
   Material,
@@ -129,6 +130,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     EMPTY,
   )
 
+  // ready-made question packs shipped with the app land in every profile once
+  const hasProfile = !!profile
+  useEffect(() => {
+    if (activeId && hasProfile) ensureBuiltinPacks(activeId)
+  }, [activeId, hasProfile])
+
   const [settings, setSettings] = useState<Settings>(() => loadSettings(activeId))
   useEffect(() => setSettings(loadSettings(activeId)), [activeId])
   useEffect(() => {
@@ -187,6 +194,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     async (id: string) => {
       await deleteProfileCascade(id)
       removeSettings(id)
+      forgetBuiltinPacks(id)
       if (id === activeId) switchProfile(null)
     },
     [activeId, switchProfile],

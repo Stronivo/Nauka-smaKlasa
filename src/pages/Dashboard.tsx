@@ -1,3 +1,4 @@
+import { BUILTIN_PACKS } from '../lib/builtin'
 import { useMemo } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowRight, BookCopy, Check, Clock, FileQuestion, Flame, Library, Play, RotateCcw, Sparkles, Target, Trophy } from 'lucide-react'
@@ -90,6 +91,18 @@ export default function Dashboard() {
   const goalPct = Math.min(1, view.todayXp / goal)
   const empty = data.subjects.length === 0 || data.questions.length === 0
 
+  // the ready-made pack, offered until the first finished session
+  const starter = (() => {
+    if (view.doneSessions.length > 0) return null
+    const pack = BUILTIN_PACKS[0]
+    const subject = data.subjects.find((s) => s.name.toLowerCase() === pack.subject.name.toLowerCase())
+    if (!subject) return null
+    const count = data.questions.filter((q) => q.subjectId === subject.id).length
+    if (!count) return null
+    const topics = data.topics.filter((t) => t.subjectId === subject.id).length
+    return { subject, count, topics, section: pack.section ?? pack.title }
+  })()
+
   const steps = [
     { done: data.subjects.length > 0, label: 'Dodaj pierwszy przedmiot', to: '/przedmioty', icon: Library },
     { done: data.materials.length > 0, label: 'Dodaj materiał — zdjęcia, PDF lub notatkę', to: '/materialy/nowy', icon: BookCopy },
@@ -170,7 +183,7 @@ export default function Dashboard() {
             <section className="card anim-rise p-6">
               <div className="kicker mb-2">Pierwsze kroki</div>
               <h2 className="title text-xl">Zbuduj swoje centrum nauki</h2>
-              <p className="mt-1 text-sm text-ink-2">Aplikacja nie ma gotowych pytań — uczysz się z własnych materiałów. Cztery kroki i ruszasz.</p>
+              <p className="mt-1 text-sm text-ink-2">Dodaj własne przedmioty, materiały i pytania. Cztery kroki i ruszasz.</p>
               <ol className="mt-5 divide-y divide-line border-y border-line">
                 {steps.map((s, i) => (
                   <li key={s.label}>
@@ -184,6 +197,26 @@ export default function Dashboard() {
                   </li>
                 ))}
               </ol>
+            </section>
+          )}
+
+          {starter && (
+            <section className="card anim-rise p-6">
+              <div className="kicker mb-2">Gotowe do nauki</div>
+              <h2 className="title text-xl">
+                {starter.subject.name} · {starter.section}
+              </h2>
+              <p className="mt-1 text-sm text-ink-2">
+                {starter.count} pytań i zadań w {starter.topics} tematach, prosto z podręcznika. Rozwiąż pierwszy quiz albo wybierz temat.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                <button className="btn btn-primary" onClick={() => navigate(`/sesja?mode=quiz&subject=${starter.subject.id}&count=10`)}>
+                  <Play size={16} fill="currentColor" /> Zacznij quiz
+                </button>
+                <Link to={`/przedmioty/${starter.subject.id}`} className="btn btn-outline">
+                  Zobacz tematy <ArrowRight size={16} />
+                </Link>
+              </div>
             </section>
           )}
 

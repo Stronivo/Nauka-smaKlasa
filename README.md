@@ -8,6 +8,7 @@ Osobista aplikacja do nauki dla ósmej klasy. Działa w przeglądarce i offline 
 - 7 typów pytań, tryby Nauka, Quiz, Test, Powtórka i Egzamin
 - XP, poziomy, odznaki, serie i wykresy postępów
 - Eksport i import kopii zapasowej (ZIP)
+- Na start gotowy dział: Biologia · Genetyka (100 pytań), dodawany do każdego profilu
 
 ## Uruchomienie
 
