@@ -1,0 +1,1419 @@
+{
+  "format": "centrum-nauki-pack",
+  "version": 1,
+  "title": "Genetyka — 100 pytań i zadań",
+  "subject": {
+    "name": "Biologia",
+    "icon": "Leaf",
+    "color": "forest"
+  },
+  "section": "Genetyka",
+  "topics": [
+    {
+      "name": "1. Czym jest genetyka?",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Czym zajmuje się genetyka?",
+          "options": [
+            "Budową i działaniem narządów człowieka",
+            "Dziedziczeniem cech oraz zmiennością organizmów",
+            "Klasyfikacją organizmów",
+            "Zależnościami między organizmami a środowiskiem"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Genetyka to nauka zajmująca się dziedziczeniem cech oraz zmiennością organizmów."
+        },
+        {
+          "type": "fill",
+          "prompt": "Cechy, które odziedziczyliśmy po rodzicach, to cechy [[dziedziczne]], a cechy nabyte w ciągu życia to cechy [[niedziedziczne|nabyte]].",
+          "hint": "Jedne przekazujemy potomstwu, drugich nie.",
+          "explanation": "Cech niedziedzicznych (np. blizn, umiejętności czytania) nie przekazujemy potomstwu."
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz wszystkie cechy dziedziczne.",
+          "options": [
+            "Kolor oczu",
+            "Blizna po skaleczeniu",
+            "Umiejętność zwijania języka w rurkę",
+            "Umiejętność jazdy na rowerze",
+            "Rysy twarzy",
+            "Opalenizna"
+          ],
+          "correct": [
+            0,
+            2,
+            4
+          ],
+          "hint": "Szukaj cech, z którymi się rodzimy, a nie tych, które zdobywamy w ciągu życia.",
+          "explanation": "Blizna, jazda na rowerze i opalenizna powstają pod wpływem środowiska, więc są niedziedziczne."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Cechy niedziedziczne powstają pod wpływem czynników środowiska i nie są przekazywane potomstwu.",
+          "correct": [
+            1
+          ],
+          "explanation": "To prawda, np. blizna czy umiejętność czytania nie przechodzą na dzieci."
+        },
+        {
+          "type": "open",
+          "prompt": "Wyjaśnij, czym jest zmienność organizmów.",
+          "answers": [
+            "Zmienność to występowanie różnic między osobnikami tego samego gatunku."
+          ],
+          "keywords": [
+            "różnic",
+            "osobnik",
+            "gatunk"
+          ],
+          "hint": "Chodzi o różnice między przedstawicielami jednego gatunku.",
+          "explanation": "Zmienność to występowanie różnic między osobnikami tego samego gatunku."
+        },
+        {
+          "type": "multi",
+          "prompt": "Co jest przyczyną zmienności organizmów?",
+          "options": [
+            "Rozmnażanie płciowe",
+            "Wpływ środowiska",
+            "Mitoza komórek skóry",
+            "Wspólne cechy gatunkowe"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "explanation": "Zmienność wynika z rozmnażania płciowego (potomstwo dziedziczy cechy po obojgu rodzicach) i z wpływu środowiska."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj przykład do rodzaju cechy.",
+          "pairs": [
+            {
+              "left": "Dwunożność",
+              "right": "cecha gatunkowa"
+            },
+            {
+              "left": "Brzmienie głosu",
+              "right": "cecha indywidualna"
+            },
+            {
+              "left": "Blizna",
+              "right": "cecha niedziedziczna"
+            },
+            {
+              "left": "Kolor skóry",
+              "right": "cecha dziedziczna"
+            }
+          ],
+          "explanation": "Cechy gatunkowe mają wszyscy ludzie, a cechy indywidualne odróżniają nas od siebie."
+        },
+        {
+          "type": "single",
+          "prompt": "Który związek chemiczny odpowiada za przekazywanie cech dziedzicznych?",
+          "options": [
+            "Białko",
+            "Glukoza",
+            "Kwas deoksyrybonukleinowy (DNA)",
+            "Hemoglobina"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "W połowie XX wieku odkryto, że cechy dziedziczne przekazuje DNA obecny w jądrze komórkowym."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj dziedzinę do sposobu, w jaki korzysta z genetyki.",
+          "pairs": [
+            {
+              "left": "Medycyna",
+              "right": "wykrywanie podatności na choroby"
+            },
+            {
+              "left": "Kryminalistyka",
+              "right": "ustalanie sprawców przestępstw"
+            },
+            {
+              "left": "Archeologia",
+              "right": "badanie kopalnego DNA"
+            },
+            {
+              "left": "Hodowla i uprawa",
+              "right": "otrzymywanie odmian o pożądanych cechach"
+            }
+          ]
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Do badania DNA w kryminalistyce zawsze potrzebne są linie papilarne z opuszka palca.",
+          "correct": [
+            0
+          ],
+          "hint": "Zastanów się, co zawiera komórki człowieka.",
+          "explanation": "Fałsz. Wystarczy włos, ślina czy plama krwi, bo zawierają komórki z DNA. Badanie nazywa się genetycznym odciskiem palca."
+        },
+        {
+          "type": "single",
+          "prompt": "Pszenżyto to zboże otrzymane przez skrzyżowanie:",
+          "options": [
+            "kukurydzy i owsa",
+            "pszenicy i żyta",
+            "jęczmienia i pszenicy",
+            "ryżu i żyta"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Pszenżyto powstało ze skrzyżowania pszenicy i żyta i ma cechy obu gatunków."
+        }
+      ]
+    },
+    {
+      "name": "2. Nośnik informacji genetycznej – DNA",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Gdzie w komórce znajduje się DNA?",
+          "options": [
+            "W błonie komórkowej",
+            "W jądrze komórkowym",
+            "W wakuoli",
+            "W ścianie komórkowej"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "DNA znajduje się w jądrze komórkowym, które kieruje procesami w komórce."
+        },
+        {
+          "type": "fill",
+          "prompt": "Gen to [[odcinek|fragment]] DNA, który zawiera informację o budowie [[białka]].",
+          "explanation": "Każdy gen odpowiada za wytworzenie innego białka, a białka decydują o cechach."
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz składniki pojedynczego nukleotydu DNA.",
+          "options": [
+            "Deoksyryboza",
+            "Ryboza",
+            "Reszta kwasu fosforowego",
+            "Zasada azotowa",
+            "Aminokwas"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ],
+          "hint": "Nukleotyd ma trzy części: cukier, resztę kwasu i zasadę.",
+          "explanation": "Nukleotyd DNA to cukier deoksyryboza, reszta kwasu fosforowego i jedna z czterech zasad azotowych. Ryboza występuje w RNA."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj zasadę azotową do zasady, z którą łączy się w DNA.",
+          "pairs": [
+            {
+              "left": "Adenina (A)",
+              "right": "Tymina (T)"
+            },
+            {
+              "left": "Cytozyna (C)",
+              "right": "Guanina (G)"
+            }
+          ],
+          "explanation": "Zgodnie z zasadą komplementarności A łączy się zawsze z T, a C z G."
+        },
+        {
+          "type": "single",
+          "prompt": "Nić DNA ma sekwencję ATGCCA. Która sekwencja należy do nici komplementarnej?",
+          "hint": "A ↔ T, C ↔ G. Zamieniaj literę po literze.",
+          "explanation": "A→T, T→A, G→C, C→G, C→G, A→T, więc wynik to TACGGT.",
+          "options": [
+            "TACGGT",
+            "TACGGA",
+            "ATGCCA",
+            "UACGGU"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Nić DNA ma sekwencję TTAGCG. Która sekwencja należy do nici komplementarnej?",
+          "hint": "T łączy się z A, G z C.",
+          "explanation": "T→A, T→A, A→T, G→C, C→G, G→C, więc wynik to AATCGC.",
+          "options": [
+            "AATCGG",
+            "AATCGC",
+            "GCGATT",
+            "TTAGCG"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jak nazywamy postać cząsteczki DNA zbudowanej z dwóch nici spiralnie skręconych wokół wspólnej osi?",
+          "options": [
+            "Chromatyda",
+            "Podwójna helisa",
+            "Centromer",
+            "Kariotyp"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Dwie nici ułożone równolegle i spiralnie skręcone wokół wspólnej osi tworzą podwójną helisę."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Geny stanowią większość DNA człowieka — około 98%.",
+          "correct": [
+            0
+          ],
+          "explanation": "Fałsz. Geny to tylko około 2% DNA. Pozostałe 98% to odcinki, które nie kodują żadnych cech."
+        },
+        {
+          "type": "fill",
+          "prompt": "Kolejność nukleotydów w nici DNA nazywamy [[sekwencją|sekwencja]] DNA.",
+          "explanation": "Od sekwencji DNA zależą cechy organizmu."
+        },
+        {
+          "type": "single",
+          "prompt": "Ile metrów nici DNA znajduje się łącznie w jednej komórce człowieka?",
+          "options": [
+            "Około 2 milimetrów",
+            "Ponad 2 metry",
+            "Około 20 centymetrów",
+            "Ponad 200 metrów"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "W jednej komórce człowieka jest ponad dwa metry nici DNA, dlatego musi być ona ciasno upakowana."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj pojęcie do definicji.",
+          "pairs": [
+            {
+              "left": "Chromatyna",
+              "right": "DNA połączony z białkami"
+            },
+            {
+              "left": "Chromosom",
+              "right": "najbardziej upakowana postać chromatyny"
+            },
+            {
+              "left": "Kariotyp",
+              "right": "kompletny zestaw chromosomów gatunku"
+            },
+            {
+              "left": "Centromer",
+              "right": "miejsce połączenia chromatyd"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Ile chromosomów zawiera kariotyp człowieka?",
+          "options": [
+            "23",
+            "44",
+            "46",
+            "78"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "Kariotyp człowieka to 46 chromosomów. Pies ma ich 78."
+        },
+        {
+          "type": "order",
+          "prompt": "Ułóż etapy replikacji DNA we właściwej kolejności.",
+          "options": [
+            "Podwójna helisa rozplata się, a nici DNA rozdzielają się",
+            "Do każdej nici dołączane są wolne nukleotydy zgodnie z regułą komplementarności",
+            "Powstają dwie identyczne cząsteczki DNA – każda ma jedną nić starą i jedną nową",
+            "Chromosom zawiera dwie cząsteczki DNA, które zostaną rozdzielone podczas podziału komórki"
+          ],
+          "explanation": "Replikacja to tworzenie kopii DNA przed podziałem komórki."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj rodzaj RNA do jego funkcji.",
+          "pairs": [
+            {
+              "left": "mRNA",
+              "right": "przenosi informację o budowie białka z jądra do cytoplazmy"
+            },
+            {
+              "left": "tRNA",
+              "right": "dostarcza aminokwasy do miejsca syntezy białek"
+            },
+            {
+              "left": "rRNA",
+              "right": "buduje rybosomy"
+            }
+          ],
+          "explanation": "RNA różni się od DNA: ma cukier rybozę i uracyl zamiast tyminy, a zwykle jest jednoniciowy."
+        }
+      ]
+    },
+    {
+      "name": "3. Podziały komórkowe",
+      "questions": [
+        {
+          "type": "match",
+          "prompt": "Dopasuj rodzaj komórki do jej zestawu chromosomów.",
+          "pairs": [
+            {
+              "left": "Komórka naskórka",
+              "right": "diploidalna (2n)"
+            },
+            {
+              "left": "Plemnik",
+              "right": "haploidalna (n)"
+            },
+            {
+              "left": "Komórka jajowa",
+              "right": "haploidalna (n) – gameta"
+            },
+            {
+              "left": "Komórka mięśniowa",
+              "right": "diploidalna (2n) – somatyczna"
+            }
+          ],
+          "explanation": "Komórki somatyczne są diploidalne, a gamety (plemniki i komórki jajowe) haploidalne."
+        },
+        {
+          "type": "open",
+          "prompt": "Czym są chromosomy homologiczne?",
+          "answers": [
+            "To odpowiadające sobie chromosomy z dwóch zestawów, jeden od matki, a drugi od ojca, o takiej samej wielkości i kształcie, zawierające geny tych samych cech."
+          ],
+          "keywords": [
+            "matk",
+            "kształt"
+          ],
+          "hint": "Pomyśl: skąd pochodzą dwa zestawy chromosomów i co mają wspólnego.",
+          "explanation": "Chromosomy homologiczne mają taką samą wielkość i kształt i zawierają geny warunkujące te same cechy. Jeden pochodzi od matki, drugi od ojca."
+        },
+        {
+          "type": "fill",
+          "prompt": "Komórki diploidalne oznaczamy symbolem [[2n]], a haploidalne symbolem [[n]].",
+          "explanation": "2n to podwójny zestaw chromosomów, a n pojedynczy."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Komórki somatyczne to wszystkie komórki organizmu z wyjątkiem komórek rozrodczych.",
+          "correct": [
+            1
+          ],
+          "explanation": "Prawda. Gamety, czyli komórki rozrodcze, nie należą do komórek somatycznych."
+        },
+        {
+          "type": "single",
+          "prompt": "Co zawsze poprzedza podział jądra komórkowego?",
+          "options": [
+            "Podział cytoplazmy",
+            "Replikacja DNA",
+            "Zanik rybosomów",
+            "Powstanie gamet"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Przed podziałem powstaje kopia DNA (replikacja), więc każdy chromosom składa się z dwóch identycznych chromatyd."
+        },
+        {
+          "type": "single",
+          "prompt": "Ile komórek potomnych powstaje w wyniku mitozy?",
+          "options": [
+            "Jedna",
+            "Dwie",
+            "Trzy",
+            "Cztery"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Mitoza daje dwie identyczne komórki potomne z taką samą liczbą chromosomów jak komórka macierzysta."
+        },
+        {
+          "type": "single",
+          "prompt": "Ile komórek potomnych powstaje w wyniku mejozy?",
+          "options": [
+            "Dwie diploidalne",
+            "Dwie haploidalne",
+            "Cztery haploidalne",
+            "Cztery diploidalne"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "Mejoza składa się z dwóch podziałów i daje cztery komórki haploidalne."
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz przykłady znaczenia mitozy.",
+          "options": [
+            "Rozmnażanie bezpłciowe ameby",
+            "Gojenie się ran",
+            "Odrastanie ogona jaszczurki",
+            "Wytwarzanie plemników",
+            "Wzrost włosów i paznokci",
+            "Wytwarzanie krwinek"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "hint": "Tylko jedna odpowiedź dotyczy gamet.",
+          "explanation": "Plemniki, czyli gamety, powstają w wyniku mejozy. Pozostałe procesy wymagają mitozy."
+        },
+        {
+          "type": "order",
+          "prompt": "Ułóż etapy mitozy we właściwej kolejności.",
+          "options": [
+            "DNA przyjmuje postać chromosomów, zanika otoczka jądrowa i tworzy się wrzeciono podziałowe",
+            "Chromosomy łączą się z wrzecionem i ustawiają w płaszczyźnie równikowej komórki",
+            "Chromatydy oddzielają się i są odciągane do przeciwległych biegunów komórki",
+            "Odtwarza się otoczka jądrowa, dzieli się cytoplazma i powstają dwie komórki potomne"
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Przyporządkuj cechę do rodzaju podziału.",
+          "pairs": [
+            {
+              "left": "Jeden podział",
+              "right": "mitoza"
+            },
+            {
+              "left": "Dwa następujące po sobie podziały",
+              "right": "mejoza"
+            },
+            {
+              "left": "Wytwarzanie komórek somatycznych",
+              "right": "mitoza – komórki identyczne"
+            },
+            {
+              "left": "Wytwarzanie gamet",
+              "right": "mejoza – podział redukcyjny"
+            }
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Dlaczego mejozę nazywa się podziałem redukcyjnym?",
+          "answers": [
+            "Bo powstają komórki o zredukowanej, czyli o połowę mniejszej liczbie chromosomów."
+          ],
+          "keywords": [
+            "połow",
+            "chromosom"
+          ],
+          "hint": "Co dzieje się z liczbą chromosomów w gametach?",
+          "explanation": "Mejoza redukuje liczbę chromosomów o połowę (z 2n do n). Gdyby gamety były diploidalne, po każdym zapłodnieniu ilość materiału genetycznego by się podwajała."
+        },
+        {
+          "type": "single",
+          "prompt": "Ile chromosomów ma plemnik człowieka?",
+          "options": [
+            "23",
+            "46",
+            "22",
+            "92"
+          ],
+          "correct": [
+            0
+          ],
+          "hint": "Gamety są haploidalne – mają połowę z 46.",
+          "explanation": "Gamety człowieka mają 23 chromosomy. Po zapłodnieniu zygota ma znów 46."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Dzięki wymianie fragmentów DNA między chromosomami homologicznymi podczas mejozy każda gameta jest niepowtarzalna.",
+          "correct": [
+            1
+          ],
+          "explanation": "Prawda. Wymiana fragmentów i losowe rozdzielanie chromosomów to rekombinacja genetyczna."
+        },
+        {
+          "type": "fill",
+          "prompt": "Komórkę, która ulega podziałowi, nazywamy komórką [[macierzystą|macierzysta]], a komórki z niej powstałe – komórkami [[potomnymi|potomne]].",
+          "explanation": "Z jednej komórki macierzystej w mitozie powstają dwie komórki potomne."
+        }
+      ]
+    },
+    {
+      "name": "4. Podstawowe prawa dziedziczenia",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Kto jest nazywany ojcem genetyki?",
+          "options": [
+            "Karol Darwin",
+            "Gregor Mendel",
+            "Ludwik Pasteur",
+            "Maria Skłodowska-Curie"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Gregor Mendel, zakonnik żyjący w XIX wieku, sformułował podstawowe prawa dziedziczenia."
+        },
+        {
+          "type": "single",
+          "prompt": "Na jakiej roślinie Mendel prowadził swoje doświadczenia?",
+          "options": [
+            "Pszenicy",
+            "Grochu zwyczajnym",
+            "Fasoli",
+            "Kukurydzy"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Mendel badał różne odmiany grochu zwyczajnego, zaczynając od czystych linii."
+        },
+        {
+          "type": "fill",
+          "prompt": "Różne wersje tego samego genu nazywamy [[allelami|allele]].",
+          "explanation": "Na przykład jeden allel genu barwy włosów warunkuje włosy ciemne, a drugi jasne."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj genotyp do jego nazwy.",
+          "pairs": [
+            {
+              "left": "AA",
+              "right": "homozygota dominująca"
+            },
+            {
+              "left": "aa",
+              "right": "homozygota recesywna"
+            },
+            {
+              "left": "Aa",
+              "right": "heterozygota"
+            }
+          ],
+          "explanation": "Allel dominujący zapisujemy wielką literą, a recesywny małą."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "U heterozygoty Aa ujawnia się cecha recesywna.",
+          "correct": [
+            0
+          ],
+          "explanation": "Fałsz. U heterozygoty ujawnia się cecha dominująca, bo allel A maskuje allel a."
+        },
+        {
+          "type": "open",
+          "prompt": "Czym różni się genotyp od fenotypu?",
+          "answers": [
+            "Genotyp to zespół wszystkich genów organizmu, a fenotyp to cechy możliwe do zaobserwowania, które zależą od genotypu i środowiska."
+          ],
+          "keywords": [
+            "zespół",
+            "zaobserw"
+          ],
+          "hint": "Jedno to zapis genów, drugie to to, co widać.",
+          "explanation": "Genotyp to zespół genów, np. Aa. Fenotyp to obserwowalne cechy, np. kolor włosów. Powstaje pod wpływem genów i środowiska."
+        },
+        {
+          "type": "single",
+          "prompt": "Pierwsze prawo Mendla (prawo czystości gamet) mówi, że:",
+          "options": [
+            "w każdej gamecie znajduje się tylko jeden allel danego genu",
+            "gamety zawierają oba allele danego genu",
+            "allel dominujący zawsze przechodzi na potomstwo",
+            "potomstwo jest zawsze identyczne z rodzicami"
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": "Każda gameta (komórka jajowa i plemnik) zawiera tylko jeden allel danego genu."
+        },
+        {
+          "type": "single",
+          "prompt": "Ile rodzajów gamet wytwarza heterozygota Aa?",
+          "options": [
+            "Jeden: A",
+            "Jeden: a",
+            "Dwa: A i a",
+            "Cztery"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "Połowa gamet heterozygoty zawiera allel A, a połowa allel a."
+        },
+        {
+          "type": "fill",
+          "prompt": "W krzyżówce pokolenie rodzicielskie oznaczamy literą [[P]], a pierwsze pokolenie potomne zapisem [[F1|F₁]].",
+          "explanation": "F₂ oznacza drugie pokolenie potomne."
+        },
+        {
+          "type": "single",
+          "prompt": "Skrzyżowano groch o czerwonych kwiatach AA z grochem o białych kwiatach aa. Jakie kwiaty będzie miało pokolenie F₁?",
+          "options": [
+            "Wszystkie białe",
+            "Wszystkie czerwone",
+            "Połowa czerwonych, połowa białych",
+            "3/4 czerwonych, 1/4 białych"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Każdy potomek dostaje A od jednego rodzica i a od drugiego.",
+          "explanation": "Całe F₁ ma genotyp Aa, więc wszystkie rośliny mają czerwone kwiaty (cecha dominująca)."
+        },
+        {
+          "type": "single",
+          "prompt": "Skrzyżowano dwie heterozygoty Aa × Aa (czerwone kwiaty dominują nad białymi). Jaka część potomstwa będzie miała białe kwiaty?",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "3/4"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Narysuj tabelkę 2×2 i policz pola z aa.",
+          "explanation": "Krzyżówka daje AA, Aa, Aa i aa. Tylko aa (1/4) ma białe kwiaty."
+        },
+        {
+          "type": "multi",
+          "prompt": "Krzyżówka Aa × Aa. Zaznacz wszystkie genotypy, które mogą wystąpić u potomstwa.",
+          "options": [
+            "AA",
+            "Aa",
+            "aa",
+            "AAa"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Z połączenia gamet A i a z gametami A i a powstają AA, Aa i aa w stosunku 1:2:1."
+        },
+        {
+          "type": "single",
+          "prompt": "Na przykładzie genu B: która para to kolejno homozygota dominująca i heterozygota?",
+          "explanation": "Homozygota dominująca to BB, heterozygota Bb, a homozygota recesywna bb.",
+          "options": [
+            "BB i Bb",
+            "Bb i bb",
+            "bb i BB",
+            "BB i bb"
+          ],
+          "correct": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5. Dziedziczenie cech u człowieka",
+      "questions": [
+        {
+          "type": "multi",
+          "prompt": "Zaznacz cechy dominujące u człowieka.",
+          "options": [
+            "Ciemne włosy",
+            "Jasne włosy",
+            "Piegi",
+            "Dołki w policzkach",
+            "Proste włosy",
+            "Umiejętność zwijania języka w rurkę"
+          ],
+          "correct": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "explanation": "Jasne i proste włosy to cechy recesywne. Ciemne włosy, piegi, dołki i zwijanie języka dominują."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj cechę dominującą do odpowiadającej jej cechy recesywnej.",
+          "pairs": [
+            {
+              "left": "Kręcone włosy",
+              "right": "proste włosy"
+            },
+            {
+              "left": "Piegi",
+              "right": "brak piegów"
+            },
+            {
+              "left": "Ciemny kolor oczu",
+              "right": "jasny kolor oczu"
+            },
+            {
+              "left": "Odstające uszy",
+              "right": "przylegające uszy"
+            }
+          ]
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Cecha recesywna, np. jasne włosy, ujawnia się tylko u homozygot recesywnych.",
+          "correct": [
+            1
+          ],
+          "explanation": "Prawda. Cecha recesywna ujawnia się tylko wtedy, gdy osoba ma dwa allele recesywne (aa)."
+        },
+        {
+          "type": "multi",
+          "prompt": "Które cechy człowieka zależą od wielu genów i od środowiska?",
+          "options": [
+            "Wzrost",
+            "Masa ciała",
+            "Grupa krwi",
+            "Barwa skóry"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Wzrost, masa ciała i barwa skóry zależą od wielu genów i środowiska. Grupa krwi zależy od jednego genu."
+        },
+        {
+          "type": "single",
+          "prompt": "Rodzice są heterozygotami pod względem genu piegów (Aa × Aa). Jakie jest prawdopodobieństwo urodzenia dziecka bez piegów?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Brak piegów to cecha recesywna – szukaj aa.",
+          "explanation": "Krzyżówka Aa × Aa daje 1/4 aa, czyli 25% dzieci bez piegów."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka jest heterozygotą i ma dołki w policzkach (Aa), a ojciec ich nie ma (aa). Jakie jest prawdopodobieństwo urodzenia dziecka bez dołków?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "correct": [
+            2
+          ],
+          "hint": "Gamety matki: A i a, gamety ojca: a i a.",
+          "explanation": "Potomstwo to Aa, Aa, aa, aa, czyli 50% dzieci bez dołków."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka jest homozygotą dominującą (AA) i ma dołki w policzkach, a ojciec ich nie ma (aa). Jakie jest prawdopodobieństwo urodzenia dziecka bez dołków?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": "Wszystkie dzieci będą Aa, więc każde będzie miało dołki."
+        },
+        {
+          "type": "open",
+          "prompt": "Mama ma kręcone włosy i jest homozygotą (AA), a tata ma proste włosy (aa). Jakie jest prawdopodobieństwo urodzenia dziecka o kręconych włosach?",
+          "answers": [
+            "100%",
+            "100 procent",
+            "wszystkie dzieci"
+          ],
+          "hint": "Każde dziecko dostanie od mamy allel A.",
+          "explanation": "Wszystkie dzieci będą heterozygotami Aa, więc mają kręcone włosy (100%)."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Dwoje rodziców, którzy nie potrafią zwijać języka w rurkę, może mieć dziecko potrafiące to zrobić.",
+          "correct": [
+            0
+          ],
+          "hint": "Brak tej umiejętności to cecha recesywna. Jakie są genotypy takich rodziców?",
+          "explanation": "Fałsz. Obydwoje rodzice są aa, więc wszystkie dzieci też będą aa i nie zwiną języka (przy dziedziczeniu jednogenowym)."
+        },
+        {
+          "type": "order",
+          "prompt": "Ułóż etapy drogi „od genu do cechy”.",
+          "options": [
+            "W jądrze komórkowym na podstawie informacji w DNA powstaje mRNA",
+            "mRNA przenika do cytozolu, gdzie służy jako matryca do budowy białka",
+            "tRNA dostarcza aminokwasy, które łączą się przy udziale rybosomów",
+            "Łańcuch aminokwasów zwija się i tworzy funkcjonalne białko, np. enzym",
+            "Białko (enzym) uczestniczy w wytwarzaniu barwnika, np. melaniny – ujawnia się cecha"
+          ]
+        },
+        {
+          "type": "fill",
+          "prompt": "Barwniki nadające kolor skórze, włosom i tęczówkom to [[melaniny|melanina]].",
+          "explanation": "W genach zapisana jest informacja o budowie enzymów potrzebnych do wytworzenia melanin."
+        },
+        {
+          "type": "open",
+          "prompt": "Dlaczego bliźnięta jednojajowe, mające takie same geny, mogą się różnić wyglądem w dorosłym życiu?",
+          "answers": [
+            "Bo na cechy wpływa także środowisko, np. tryb życia, odżywianie i aktywność fizyczna."
+          ],
+          "keywords": [
+            "środowisk"
+          ],
+          "hint": "Nie tylko geny decydują o fenotypie.",
+          "explanation": "Fenotyp zależy od genów i od środowiska: diety, trybu życia, stanu zdrowia czy kondycji."
+        }
+      ]
+    },
+    {
+      "name": "6. Dziedziczenie płci u człowieka",
+      "questions": [
+        {
+          "type": "fill",
+          "prompt": "Kariotyp człowieka to [[22]] pary chromosomów autosomalnych i jedna para chromosomów [[płci|plci]].",
+          "explanation": "Razem daje to 23 pary, czyli 46 chromosomów."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj osobę do zestawu chromosomów płci.",
+          "pairs": [
+            {
+              "left": "Kobieta",
+              "right": "XX"
+            },
+            {
+              "left": "Mężczyzna",
+              "right": "XY"
+            },
+            {
+              "left": "Komórka jajowa",
+              "right": "zawsze X"
+            },
+            {
+              "left": "Plemnik",
+              "right": "X albo Y"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Od czego zależy płeć dziecka?",
+          "options": [
+            "Od komórki jajowej matki",
+            "Od plemnika, który połączy się z komórką jajową",
+            "Od wieku rodziców",
+            "Od autosomów"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Komórka jajowa zawsze ma chromosom X. Plemnik z X da dziewczynkę, a plemnik z Y chłopca."
+        },
+        {
+          "type": "single",
+          "prompt": "Jakie jest prawdopodobieństwo urodzenia się chłopca?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "100%"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Krzyżówka XX × XY.",
+          "explanation": "Z krzyżówki XX × XY wychodzi 2 × XX i 2 × XY, czyli po 50%."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Chromosom X zawiera więcej genów niż chromosom Y.",
+          "correct": [
+            1
+          ],
+          "explanation": "Prawda. Na chromosomie X zidentyfikowano ponad 1000 genów, a na Y ponad 100."
+        },
+        {
+          "type": "fill",
+          "prompt": "Chromosomy, które nie są związane z płcią, nazywamy chromosomami [[autosomalnymi|autosomami]].",
+          "explanation": "Człowiek ma 22 pary autosomów."
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz choroby sprzężone z płcią.",
+          "options": [
+            "Hemofilia",
+            "Daltonizm",
+            "Mukowiscydoza",
+            "Zespół Downa"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "explanation": "Geny hemofilii i daltonizmu leżą na chromosomie X. Mukowiscydoza i zespół Downa nie są sprzężone z płcią."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj chorobę do jej opisu.",
+          "pairs": [
+            {
+              "left": "Hemofilia",
+              "right": "zaburzenie krzepliwości krwi"
+            },
+            {
+              "left": "Daltonizm",
+              "right": "wada rozpoznawania barw, głównie czerwonej i zielonej"
+            }
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wyjaśnij, dlaczego mężczyźni częściej niż kobiety chorują na choroby recesywne sprzężone z płcią.",
+          "answers": [
+            "Mężczyźni mają tylko jeden chromosom X, więc jeden wadliwy allel wystarczy, by wystąpiła choroba. Kobieta musi mieć wadliwy allel na obu chromosomach X."
+          ],
+          "keywords": [
+            "jeden",
+            "chromosom X"
+          ],
+          "hint": "Ile chromosomów X ma mężczyzna, a ile kobieta?",
+          "explanation": "Chromosom Y nie ma odpowiadającego allelu, więc u mężczyzny wadliwy allel na X zawsze się ujawnia."
+        },
+        {
+          "type": "single",
+          "prompt": "Jak nazywamy kobietę, która ma jeden prawidłowy i jeden wadliwy allel genu hemofilii (XᴴXʰ)?",
+          "options": [
+            "Chora",
+            "Nosicielka",
+            "Homozygota recesywna",
+            "Daltonistka"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Nosicielka nie choruje, ale może przekazać wadliwy allel potomstwu."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka jest nosicielką hemofilii (XᴴXʰ), a ojciec jest zdrowy (XᴴY). Jakie jest prawdopodobieństwo, że ich syn będzie chory?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "correct": [
+            2
+          ],
+          "hint": "Syn dostaje chromosom Y od ojca, a X od matki.",
+          "explanation": "Syn dostaje od matki Xᴴ albo Xʰ, każdy z prawdopodobieństwem 50%. Z Xʰ będzie chory."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka jest nosicielką daltonizmu (XᴰXᵈ), a ojciec prawidłowo rozpoznaje barwy (XᴰY). Jakie jest prawdopodobieństwo, że ich dziecko będzie daltonistą?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Wypisz 4 możliwe genotypy dzieci.",
+          "explanation": "Możliwe genotypy to XᴰXᴰ, XᴰXᵈ, XᴰY i XᵈY. Tylko XᵈY, czyli syn, jest daltonistą, więc 25%."
+        }
+      ]
+    },
+    {
+      "name": "7. Dziedziczenie grup krwi",
+      "questions": [
+        {
+          "type": "multi",
+          "prompt": "Zaznacz cztery główne grupy krwi człowieka.",
+          "options": [
+            "A",
+            "B",
+            "AB",
+            "0",
+            "C",
+            "AC"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Główne grupy krwi to A, B, AB i 0."
+        },
+        {
+          "type": "single",
+          "prompt": "O grupie krwi decydują:",
+          "options": [
+            "antygeny na powierzchni krwinek czerwonych",
+            "białe krwinki",
+            "płytki krwi",
+            "liczba krwinek czerwonych"
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": "O grupie krwi decydują antygeny na powierzchni krwinek czerwonych."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj allel do jego działania.",
+          "pairs": [
+            {
+              "left": "Iᴬ",
+              "right": "allel dominujący, warunkuje antygen A"
+            },
+            {
+              "left": "Iᴮ",
+              "right": "allel dominujący, warunkuje antygen B"
+            },
+            {
+              "left": "i",
+              "right": "allel recesywny, nie koduje antygenu"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj genotyp do grupy krwi.",
+          "pairs": [
+            {
+              "left": "IᴬIᴮ",
+              "right": "AB"
+            },
+            {
+              "left": "ii",
+              "right": "0"
+            },
+            {
+              "left": "Iᴮi",
+              "right": "B"
+            },
+            {
+              "left": "Iᴬi",
+              "right": "A"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Ile różnych genotypów warunkuje cztery główne grupy krwi?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "8"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "Jest 6 genotypów: IᴬIᴬ, Iᴬi, IᴮIᴮ, Iᴮi, IᴬIᴮ i ii."
+        },
+        {
+          "type": "open",
+          "prompt": "Wyjaśnij, dlaczego jeden człowiek ma tylko dwa allele genu grupy krwi, chociaż istnieją trzy różne allele.",
+          "answers": [
+            "Bo człowiek ma dwa zestawy chromosomów i po jednym allelu dziedziczy od każdego rodzica."
+          ],
+          "keywords": [
+            "rodzic"
+          ],
+          "hint": "Pomyśl o chromosomach homologicznych.",
+          "explanation": "W genotypie jednej osoby mogą być tylko dwa allele: jeden od matki i jeden od ojca."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka ma grupę krwi A i jest homozygotą (IᴬIᴬ), a ojciec ma grupę 0 (ii). Jaką grupę krwi będą miały dzieci?",
+          "options": [
+            "Tylko 0",
+            "Tylko A",
+            "A lub 0",
+            "AB"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Wszystkie dzieci mają genotyp Iᴬi, więc grupę A."
+        },
+        {
+          "type": "single",
+          "prompt": "Matka ma grupę krwi A i jest heterozygotą (Iᴬi), a ojciec ma grupę 0 (ii). Jakie jest prawdopodobieństwo, że dziecko będzie miało grupę 0?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "correct": [
+            2
+          ],
+          "explanation": "Dzieci mogą mieć genotyp Iᴬi (grupa A) albo ii (grupa 0), każdy po 50%."
+        },
+        {
+          "type": "multi",
+          "prompt": "Matka ma grupę AB (IᴬIᴮ), a ojciec grupę A i jest heterozygotą (Iᴬi). Zaznacz grupy krwi, które może mieć ich dziecko.",
+          "options": [
+            "A",
+            "B",
+            "AB",
+            "0"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "hint": "Gamety matki: Iᴬ, Iᴮ. Gamety ojca: Iᴬ, i.",
+          "explanation": "Możliwe genotypy to IᴬIᴬ (A), Iᴬi (A), IᴬIᴮ (AB) i Iᴮi (B). Grupa 0 nie jest możliwa."
+        },
+        {
+          "type": "fill",
+          "prompt": "Osoba, u której na krwinkach czerwonych występuje antygen D, ma czynnik Rh [[dodatni|dodatnia|plus]]. Allel dominujący czynnika Rh oznaczamy literą [[R]].",
+          "explanation": "Osoba Rh− to homozygota recesywna rr."
+        },
+        {
+          "type": "single",
+          "prompt": "Kiedy może wystąpić konflikt serologiczny?",
+          "options": [
+            "Matka Rh+, ojciec Rh−, dziecko Rh−",
+            "Matka Rh−, ojciec Rh+, dziecko Rh+",
+            "Matka i ojciec Rh−",
+            "Matka Rh+, dziecko Rh+"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "Konflikt grozi, gdy matka ma Rh− (rr), a dziecko odziedziczy po ojcu Rh+ (Rr)."
+        },
+        {
+          "type": "order",
+          "prompt": "Ułóż etapy powstawania konfliktu serologicznego.",
+          "options": [
+            "Podczas pierwszej ciąży krew matki i dziecka nie ma ze sobą styczności",
+            "Podczas porodu krwinki dziecka z antygenem D przenikają do krwi matki",
+            "Organizm matki wytwarza przeciwciała przeciwko antygenowi D",
+            "W kolejnej ciąży przeciwciała matki przenikają przez łożysko i niszczą krwinki dziecka Rh+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "8. Mutacje",
+      "questions": [
+        {
+          "type": "open",
+          "prompt": "Czym jest mutacja?",
+          "answers": [
+            "Mutacja to nagła, trwała zmiana w materiale genetycznym komórki."
+          ],
+          "keywords": [
+            "nagł",
+            "trwał",
+            "zmian"
+          ],
+          "hint": "Trzy słowa klucze: nagła, trwała, zmiana…",
+          "explanation": "Mutacja to nagła, trwała zmiana w materiale genetycznym komórki."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj rodzaj mutacji do opisu.",
+          "pairs": [
+            {
+              "left": "Mutacja genowa (punktowa)",
+              "right": "zmiana sekwencji nukleotydów w genie"
+            },
+            {
+              "left": "Mutacja chromosomowa – budowy",
+              "right": "utrata lub podwojenie fragmentu chromosomu"
+            },
+            {
+              "left": "Mutacja chromosomowa – liczby",
+              "right": "błędne rozdzielenie chromosomów, np. trzy chromosomy 21"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj czynnik mutagenny do jego rodzaju.",
+          "pairs": [
+            {
+              "left": "Promieniowanie UV",
+              "right": "czynnik fizyczny"
+            },
+            {
+              "left": "Dym tytoniowy",
+              "right": "czynnik chemiczny"
+            },
+            {
+              "left": "Wirus HPV",
+              "right": "czynnik biologiczny"
+            },
+            {
+              "left": "Promieniowanie rentgenowskie (X)",
+              "right": "czynnik fizyczny – badania RTG"
+            }
+          ]
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz zachowania, które pomagają zapobiegać nowotworom.",
+          "options": [
+            "Unikanie intensywnego opalania",
+            "Palenie papierosów",
+            "Dieta bogata w błonnik",
+            "Spożywanie przypalonych potraw",
+            "Aktywny tryb życia",
+            "Spożywanie świeżych produktów"
+          ],
+          "correct": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "explanation": "Należy unikać czynników mutagennych: papierosów, przypalonych potraw, nadmiaru UV."
+        },
+        {
+          "type": "fill",
+          "prompt": "Grupę komórek, które dzielą się w niekontrolowany sposób i nie działają jak prawidłowa tkanka, nazywamy [[nowotworem|nowotwór]].",
+          "explanation": "Nowotwory złośliwe szybko rosną, niszczą sąsiednie tkanki i mogą się przenosić do innych narządów."
+        },
+        {
+          "type": "truefalse",
+          "prompt": "Wszystkie mutacje są szkodliwe dla organizmu.",
+          "correct": [
+            0
+          ],
+          "hint": "Pomyśl o anemii sierpowatej i malarii.",
+          "explanation": "Fałsz. Heterozygoty z mutacją anemii sierpowatej są mniej podatne na malarię, więc w Afryce ta mutacja bywa korzystna."
+        },
+        {
+          "type": "single",
+          "prompt": "Zespół Downa jest spowodowany:",
+          "options": [
+            "mutacją genu hemoglobiny",
+            "obecnością trzech chromosomów 21 (47 chromosomów)",
+            "brakiem chromosomu X",
+            "niedoborem melaniny"
+          ],
+          "correct": [
+            1
+          ],
+          "explanation": "To mutacja liczby chromosomów: trzeci chromosom 21 zwiększa ich liczbę do 47."
+        },
+        {
+          "type": "match",
+          "prompt": "Dopasuj chorobę genetyczną do jej opisu.",
+          "pairs": [
+            {
+              "left": "Fenyloketonuria",
+              "right": "organizm nie przekształca fenyloalaniny – konieczna specjalna dieta"
+            },
+            {
+              "left": "Mukowiscydoza",
+              "right": "zbyt gęsty śluz zatyka drogi oddechowe"
+            },
+            {
+              "left": "Albinizm",
+              "right": "brak barwnika melaniny"
+            },
+            {
+              "left": "Choroba Huntingtona",
+              "right": "obumieranie komórek nerwowych w mózgu, zwykle po 30. roku życia"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Rodzice są nosicielami mukowiscydozy (Mm × Mm). Jakie jest prawdopodobieństwo urodzenia się chorego dziecka?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "correct": [
+            1
+          ],
+          "hint": "Mukowiscydoza to choroba recesywna – chory to mm.",
+          "explanation": "Krzyżówka Mm × Mm daje MM, Mm, Mm i mm. Chore jest tylko mm, czyli 25%."
+        },
+        {
+          "type": "single",
+          "prompt": "Tylko jeden z rodziców jest nosicielem mukowiscydozy (Mm × MM). Jakie jest prawdopodobieństwo urodzenia chorego dziecka?",
+          "options": [
+            "0%",
+            "25%",
+            "50%",
+            "100%"
+          ],
+          "correct": [
+            0
+          ],
+          "explanation": "Dzieci mogą mieć genotyp MM lub Mm. Genotyp mm nie powstanie, więc ryzyko wynosi 0% (połowa dzieci może być nosicielami)."
+        },
+        {
+          "type": "multi",
+          "prompt": "Zaznacz badania prenatalne.",
+          "options": [
+            "Amniopunkcja",
+            "Badanie USG",
+            "Badanie krwi kobiety w ciąży",
+            "Badanie wzroku noworodka"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Badania prenatalne oceniają zdrowie dziecka przed urodzeniem. Amniopunkcja daje najdokładniejsze wyniki, ale niesie małe ryzyko poronienia (0,2–1%)."
+        },
+        {
+          "type": "open",
+          "prompt": "Jak wiek matki wpływa na ryzyko urodzenia dziecka z zespołem Downa?",
+          "answers": [
+            "Ryzyko rośnie wraz z wiekiem matki, szczególnie po 35.–40. roku życia.",
+            "Im starsza matka, tym większe ryzyko.",
+            "Ryzyko wzrasta z wiekiem matki."
+          ],
+          "keywords": [
+            "rośnie",
+            "wiek"
+          ],
+          "hint": "Spójrz na wykres w podręczniku: oś pozioma to wiek matki.",
+          "explanation": "Im starsza matka, tym większe ryzyko błędu w mejozie i urodzenia dziecka z zespołem Downa."
+        }
+      ]
+    }
+  ]
+}

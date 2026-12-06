@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { AlertTriangle, Download, HardDrive, Laptop, Loader2, Moon, Smartphone, Sun, Trash2, Upload } from 'lucide-react'
+import { AlertTriangle, Download, FileJson, HardDrive, Laptop, Loader2, Moon, Smartphone, Sun, Trash2, Upload } from 'lucide-react'
 import { useApp, useProfile } from '../store'
 import { confirmDialog, Modal, PageHeader, SectionTitle, Segmented, Toggle } from '../components/ui'
 import { backupFilename, downloadBlob, exportBackup, readBackup, restoreBackup, type ParsedBackup } from '../lib/backup'
 import { formatBytes } from '../lib/ops'
+import { importPack, packCount, readPack } from '../lib/pack'
 import { play } from '../lib/sound'
 import { clearInstallEvent, getInstallEvent, onInstallChange, type BIPEvent } from '../lib/install'
 
@@ -16,6 +17,7 @@ export default function SettingsPage() {
   const [busy, setBusy] = useState<string | null>(null)
   const [pending, setPending] = useState<ParsedBackup | null>(null)
   const fileInput = useRef<HTMLInputElement>(null)
+  const packInput = useRef<HTMLInputElement>(null)
   const [storage, setStorage] = useState<{ usage: number; quota: number; persisted: boolean } | null>(null)
   const [installEvt, setInstallEvt] = useState<BIPEvent | null>(getInstallEvent())
   const standalone = window.matchMedia('(display-mode: standalone)').matches
@@ -71,7 +73,33 @@ export default function SettingsPage() {
     }
   }
 
-  const lastBackup = Number(localStorage.getItem('cn:lastBackup') || 0)
+  const pickPack = async (file: File) => {
+    try {
+      const pack = await readPack(file)
+      const ok = await confirmDialog({
+        title: `Dodać pakiet „${pack.title}”?`,
+        body: `${packCount(pack)} pytań trafi do przedmiotu „${pack.subject.name}”${pack.section ? ` (dział „${pack.section}”)` : ''}, podzielonych na ${pack.topics.length} tematów. Twoje obecne dane zostaną bez zmian. Pytania, które już masz, zostaną pominięte.`,
+        confirmLabel: 'Dodaj pytania',
+      })
+      if (!ok) return
+      setBusy('Dodawanie pytań…')
+      const r = await importPack(profile.id, pack)
+      play('badge')
+      const notes = [r.skipped ? `pominięto ${r.skipped} (już były)` : '', r.invalid ? `${r.invalid} błędnych pominięto` : ''].filter(Boolean)
+      toast({
+        kind: 'success',
+        title: r.added ? `Dodano ${r.added} pytań` : 'Nic nowego do dodania',
+        body: notes.join(', ') || `Przedmiot: ${r.subject.name}`,
+      })
+      navigate(`/przedmioty/${r.subject.id}`)
+    } catch (e) {
+      toast({ kind: 'error', title: 'Nie można wczytać pakietu', body: e instanceof Error ? e.message : undefined })
+    } finally {
+      setBusy(null)
+    }
+  }
+
+  const lastBackup =Number(localStorage.getItem('cn:lastBackup') || 0)
 
   return (
     <div className="mx-auto max-w-3xl">
@@ -150,6 +178,21 @@ export default function SettingsPage() {
               <Loader2 size={16} className="animate-spin" /> {busy}
             </div>
           )}
+        </div>
+      </section>
+
+      <section className="mb-8">
+        <SectionTitle>Pakiety pytań</SectionTitle>
+        <div className="card-flat p-5">
+          <p className="text-sm leading-relaxed text-ink-2">
+            Pakiet to plik <b>.json</b> z gotowymi pytaniami, np. do jednego działu. Pytania <b>dopisują się</b> do profilu „{profile.name}”. Nic nie jest nadpisywane, a brakujący przedmiot i tematy powstają same.
+          </p>
+          <div className="mt-4">
+            <button className="btn btn-outline" onClick={() => packInput.current?.click()} disabled={!!busy}>
+              <FileJson size={16} /> Importuj pakiet pytań
+            </button>
+            <input ref={packInput} type="file" accept=".json,application/json" hidden onChange={(e) => (e.target.files?.[0] && pickPack(e.target.files[0]), (e.target.value = ''))} />
+          </div>
         </div>
       </section>
 
