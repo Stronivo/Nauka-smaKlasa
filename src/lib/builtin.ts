@@ -1,8 +1,9 @@
 import genetyka from '../packs/genetyka.json'
+import wos from '../packs/wos.json'
 import { importPack, type QuestionPack } from './pack'
 
 /** Question packs shipped with the app. Every profile gets them once, automatically. */
-export const BUILTIN_PACKS = [genetyka as unknown as QuestionPack & { id: string }]
+export const BUILTIN_PACKS = [genetyka, wos].map((p) => p as unknown as QuestionPack & { id: string })
 
 const inflight = new Set<string>()
 const key = (profileId: string, packId: string) => `cn:pack:${profileId}:${packId}`

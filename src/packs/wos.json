@@ -1,0 +1,1252 @@
+{
+  "format": "centrum-nauki-pack",
+  "version": 1,
+  "id": "wos-8-czlowiek-i-spoleczenstwo",
+  "title": "WOS — 102 pytania",
+  "subject": {
+    "name": "WOS",
+    "icon": "Landmark",
+    "color": "indigo"
+  },
+  "section": "Człowiek i społeczeństwo",
+  "topics": [
+    {
+      "name": "1. Uzdolnienia i temperament",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Co to są uzdolnienia?",
+          "options": [
+            "Cechy wyglądu odziedziczone po rodzicach",
+            "Sposób okazywania emocji",
+            "Oceny, które dostajemy w szkole",
+            "Predyspozycje, dzięki którym w danej dziedzinie uczymy się szybciej i osiągamy lepsze wyniki"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj trzy przykłady uzdolnień",
+          "answers": [
+            "Muzyczne, matematyczne, sportowe"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co trzeba robić, żeby uzdolnienia się rozwijały?",
+          "options": [
+            "Czekać, aż same się rozwiną",
+            "Ćwiczyć i pracować nad nimi",
+            "Unikać trudnych zadań",
+            "Porównywać się z innymi"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest temperament?",
+          "options": [
+            "W dużej mierze wrodzony sposób reagowania: szybkość, siła i trwałość emocji oraz poziom energii",
+            "Zdolność do szybkiej nauki w danej dziedzinie",
+            "Zasób wiedzy zdobytej w szkole",
+            "Zbiór norm przekazanych przez rodzinę"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Czym różni się temperament od uzdolnień?",
+          "options": [
+            "Temperament mówi, w czym łatwiej o wyniki, a uzdolnienia, jak reagujemy",
+            "Niczym, to dwie nazwy tego samego",
+            "Temperament zdobywamy w szkole, a uzdolnienia są nabyte w pracy",
+            "Temperament mówi, jak reagujemy, a uzdolnienia, w czym łatwiej nam osiągać wyniki"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień cztery klasyczne typy temperamentu",
+          "answers": [
+            "Sangwinik, choleryk, flegmatyk, melancholik"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest sangwinik?",
+          "options": [
+            "Spokojny i opanowany",
+            "Pogodny i towarzyski",
+            "Wrażliwy i skłonny do smutku",
+            "Wybuchowy i energiczny"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest choleryk?",
+          "options": [
+            "Wybuchowy i energiczny",
+            "Wrażliwy i skłonny do smutku",
+            "Pogodny i towarzyski",
+            "Spokojny i opanowany"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest flegmatyk?",
+          "options": [
+            "Pogodny i towarzyski",
+            "Wybuchowy i energiczny",
+            "Wrażliwy i skłonny do smutku",
+            "Spokojny i opanowany"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest melancholik?",
+          "options": [
+            "Wybuchowy i energiczny",
+            "Spokojny i opanowany",
+            "Wrażliwy i skłonny do smutku",
+            "Pogodny i towarzyski"
+          ],
+          "correct": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2. Potrzeby i piramida Maslowa",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Jak dzielimy potrzeby ze względu na pochodzenie?",
+          "options": [
+            "Na fizyczne i materialne",
+            "Na wrodzone (pierwotne) i wtórne (nabyte)",
+            "Na ważne i nieważne",
+            "Na indywidualne i państwowe"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są potrzeby wrodzone?",
+          "options": [
+            "Potrzeby, które mamy od urodzenia, np. jedzenie i sen",
+            "Potrzeby powstające pod wpływem wychowania",
+            "Potrzeby pojawiające się dopiero w dorosłości",
+            "Potrzeby narzucone przez modę"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są potrzeby wtórne?",
+          "options": [
+            "Potrzeby, które mamy od urodzenia",
+            "Potrzeby niezbędne do przeżycia",
+            "Potrzeby występujące tylko u niemowląt",
+            "Potrzeby powstające pod wpływem wychowania i otoczenia, np. potrzeba czytania"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykład potrzeby fizjologicznej",
+          "answers": [
+            "Jedzenie, picie, sen, oddychanie",
+            "Jedzenie",
+            "picie",
+            "sen",
+            "oddychanie"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykład potrzeby psychicznej",
+          "answers": [
+            "Poczucie bezpieczeństwa, miłość, akceptacja",
+            "Poczucie bezpieczeństwa",
+            "miłość",
+            "akceptacja"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykład potrzeby społecznej",
+          "answers": [
+            "Przynależność do grupy, uznanie, kontakt z innymi",
+            "Przynależność do grupy",
+            "uznanie",
+            "kontakt z innymi"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień poziomy piramidy Maslowa od dołu",
+          "answers": [
+            "Fizjologiczne, bezpieczeństwa, przynależności i miłości, szacunku i uznania, samorealizacji"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jakie potrzeby są u podstawy piramidy Maslowa?",
+          "options": [
+            "Potrzeby przynależności i miłości",
+            "Potrzeby szacunku i uznania",
+            "Fizjologiczne",
+            "Potrzeby samorealizacji"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jakie potrzeby są na szczycie piramidy Maslowa?",
+          "options": [
+            "Potrzeby szacunku i uznania",
+            "Potrzeby samorealizacji",
+            "Fizjologiczne",
+            "Potrzeby bezpieczeństwa"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest drugi od dołu poziom piramidy Maslowa?",
+          "options": [
+            "Potrzeby bezpieczeństwa",
+            "Fizjologiczne",
+            "Potrzeby samorealizacji",
+            "Potrzeby przynależności i miłości"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest trzeci od dołu poziom piramidy Maslowa?",
+          "options": [
+            "Potrzeby samorealizacji",
+            "Potrzeby bezpieczeństwa",
+            "Potrzeby szacunku i uznania",
+            "Potrzeby przynależności i miłości"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaki jest czwarty od dołu poziom piramidy Maslowa?",
+          "options": [
+            "Potrzeby bezpieczeństwa",
+            "Potrzeby przynależności i miłości",
+            "Potrzeby szacunku i uznania",
+            "Fizjologiczne"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jak można zaspokoić potrzebę bezpieczeństwa?",
+          "options": [
+            "Rozwijając pasje i talenty",
+            "Mając dom, stałą pracę, opiekę bliskich",
+            "Przez rodzinę i przyjaciół",
+            "Przez pochwały, nagrody, docenienie przez innych"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jak można zaspokoić potrzebę przynależności i miłości?",
+          "options": [
+            "Przez rodzinę i przyjaciół",
+            "Mając dom, stałą pracę, opiekę bliskich",
+            "Przez pochwały, nagrody, docenienie przez innych",
+            "Rozwijając pasje i talenty"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jak można zaspokoić potrzebę szacunku i uznania?",
+          "options": [
+            "Przez rodzinę i przyjaciół",
+            "Rozwijając pasje i talenty",
+            "Mając dom, stałą pracę, opiekę bliskich",
+            "Przez pochwały, nagrody, docenienie przez innych"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jak można zrealizować potrzebę samorealizacji?",
+          "options": [
+            "Przez pochwały, nagrody, docenienie przez innych",
+            "Mając dom, stałą pracę, opiekę bliskich",
+            "Rozwijając pasje i talenty",
+            "Przez rodzinę i przyjaciół"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jaka jest główna zasada piramidy Maslowa?",
+          "options": [
+            "Zwykle najpierw pojawiają się potrzeby wyższe, a potem niższe",
+            "Zwykle najpierw trzeba zaspokoić potrzeby niższe, żeby pojawiły się wyższe",
+            "Wszystkie potrzeby są równie pilne",
+            "Potrzeby z dołu piramidy są najmniej ważne"
+          ],
+          "correct": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3. Rodzina",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina nuklearna (mała)?",
+          "options": [
+            "Rodzice i dzieci",
+            "Rodzina wielopokoleniowa: rodzice, dzieci, dziadkowie i krewni",
+            "Rodzina patchworkowa, powstała z nowego związku rodzica, który ma dzieci z poprzedniego",
+            "Małżeństwo bez dzieci"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina rozszerzona (duża)?",
+          "options": [
+            "Rodzina patchworkowa, powstała z nowego związku rodzica, który ma dzieci z poprzedniego",
+            "Rodzice i dzieci",
+            "Małżeństwo bez dzieci",
+            "Rodzina wielopokoleniowa: rodzice, dzieci, dziadkowie i krewni"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina zrekonstruowana?",
+          "options": [
+            "Rodzice i dzieci",
+            "Rodzina wielopokoleniowa: rodzice, dzieci, dziadkowie i krewni",
+            "Rodzina patchworkowa, powstała z nowego związku rodzica, który ma dzieci z poprzedniego",
+            "Małżeństwo bez dzieci"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina patrylinearna?",
+          "options": [
+            "Dziedziczenie następuje po matce",
+            "Dziedziczenie następuje po ojcu",
+            "Dziedziczenie następuje po obojgu rodzicach",
+            "Dziedziczy wyłącznie najstarsze dziecko"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina matrylinearna?",
+          "options": [
+            "Dziedziczenie następuje po matce",
+            "Dziedziczenie następuje po ojcu",
+            "Dziedziczenie następuje po obojgu rodzicach",
+            "Dziedziczy wyłącznie najstarsze dziecko"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina bilinearna?",
+          "options": [
+            "Dziedziczenie następuje po ojcu",
+            "Dziedziczenie następuje po matce",
+            "Dziedziczy wyłącznie najstarsze dziecko",
+            "Dziedziczenie następuje po obojgu rodzicach"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina patriarchalna?",
+          "options": [
+            "Władzę sprawuje matka",
+            "Oboje partnerzy mają równe prawa i decydują wspólnie",
+            "Władzę sprawuje ojciec",
+            "Władzę sprawują dzieci"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina matriarchalna?",
+          "options": [
+            "Władzę sprawuje ojciec",
+            "Władzę sprawuje matka",
+            "Oboje partnerzy mają równe prawa i decydują wspólnie",
+            "Władzę sprawują dzieci"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest rodzina egalitarna (partnerska)?",
+          "options": [
+            "Oboje partnerzy mają równe prawa i decydują wspólnie",
+            "Władzę sprawuje ojciec",
+            "Władzę sprawuje matka",
+            "Władzę sprawują dzieci"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest monogamia?",
+          "options": [
+            "Związek małżeński z więcej niż jednym partnerem",
+            "Jeden mężczyzna ma wiele żon",
+            "Jedna kobieta ma wielu mężów",
+            "Związek dwóch osób, np. jednego męża i jednej żony"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest poligamia?",
+          "options": [
+            "Związek dwóch osób",
+            "Związek partnerów bez dzieci",
+            "Związek małżeński z więcej niż jednym partnerem",
+            "Kolejne małżeństwo zawarte po rozwodzie"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest poligynia?",
+          "options": [
+            "Związek dwóch osób, np. jednego męża i jednej żony",
+            "Jeden mężczyzna ma wiele żon",
+            "Związek małżeński z więcej niż jednym partnerem",
+            "Jedna kobieta ma wielu mężów"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest poliandria?",
+          "options": [
+            "Jedna kobieta ma wielu mężów",
+            "Związek małżeński z więcej niż jednym partnerem",
+            "Jeden mężczyzna ma wiele żon",
+            "Związek dwóch osób, np. jednego męża i jednej żony"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Według jakich kryteriów dzielimy rodziny?",
+          "options": [
+            "Wiek, płeć, zawód, wykształcenie",
+            "Miejsce zamieszkania, dochody, religia, język",
+            "Wielkość, czas trwania, formalność, rodzaj kontaktu",
+            "Budowa, dziedziczenie, sprawowanie władzy, liczba partnerów"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są treści wychowawcze rodziny?",
+          "options": [
+            "Majątek, który dziecko odziedziczy",
+            "Przedmioty, których dziecko uczy się w szkole",
+            "To, co rodzina przekazuje dziecku: język, wartości, normy, wzorce i postawy",
+            "Przepisy prawa dotyczące rodziny"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Jakie wartości i normy kształtuje rodzina?",
+          "answers": [
+            "Np. uczciwość, szacunek, odpowiedzialność"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Jakie postawy kształtuje rodzina?",
+          "answers": [
+            "Wobec ojczyzny, pracy, pieniędzy i innych ludzi"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Co rodzina przekazuje w sferze kultury?",
+          "answers": [
+            "Język, tradycje, obyczaje, religię lub światopogląd"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Jakie nawyki kształtuje rodzina?",
+          "answers": [
+            "Higieniczne, zdrowotne i związane z obowiązkami"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Czego rodzina uczy w sferze emocji?",
+          "options": [
+            "Ukrywania wszystkich emocji",
+            "Wyrażania emocji i radzenia sobie z nimi",
+            "Odczuwania wyłącznie pozytywnych emocji",
+            "Unikania rozmów o uczuciach"
+          ],
+          "correct": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4. Strategie rozwiązywania konfliktów",
+      "questions": [
+        {
+          "type": "open",
+          "prompt": "Wymień cztery strategie rozwiązywania konfliktów",
+          "answers": [
+            "Unikanie, uleganie, rywalizacja, współpraca"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Na czym polega unikanie?",
+          "options": [
+            "Na dążeniu do wygranej kosztem drugiej strony",
+            "Na szukaniu rozwiązania dobrego dla obu stron",
+            "Każda strona częściowo ustępuje",
+            "Na niepodejmowaniu sporu i wycofaniu się"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład unikania",
+          "options": [
+            "W projekcie dzielimy zadania według mocnych stron każdego",
+            "Zgadzam się na film wybrany przez brata, choć chciałem inny",
+            "Wychodzę, gdy ktoś szuka zaczepki",
+            "Upieram się, że komputer należy się tylko mnie"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Na czym polega uleganie?",
+          "options": [
+            "Każda strona częściowo ustępuje",
+            "Na rezygnacji ze swoich potrzeb na rzecz drugiej strony",
+            "Na niepodejmowaniu sporu i wycofaniu się",
+            "Na dążeniu do wygranej kosztem drugiej strony"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład ulegania",
+          "options": [
+            "Zgadzam się na film wybrany przez brata, choć chciałem inny",
+            "Upieram się, że komputer należy się tylko mnie",
+            "W projekcie dzielimy zadania według mocnych stron każdego",
+            "Wychodzę, gdy ktoś szuka zaczepki"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Na czym polega rywalizacja?",
+          "options": [
+            "Na rezygnacji ze swoich potrzeb na rzecz drugiej strony",
+            "Na szukaniu rozwiązania dobrego dla obu stron",
+            "Każda strona częściowo ustępuje",
+            "Na dążeniu do wygranej kosztem drugiej strony"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład rywalizacji",
+          "options": [
+            "Wychodzę, gdy ktoś szuka zaczepki",
+            "Zgadzam się na film wybrany przez brata, choć chciałem inny",
+            "Upieram się, że komputer należy się tylko mnie",
+            "W projekcie dzielimy zadania według mocnych stron każdego"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Na czym polega współpraca?",
+          "options": [
+            "Każda strona częściowo ustępuje",
+            "Na szukaniu rozwiązania dobrego dla obu stron",
+            "Na niepodejmowaniu sporu i wycofaniu się",
+            "Na rezygnacji ze swoich potrzeb na rzecz drugiej strony"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład współpracy",
+          "options": [
+            "W projekcie dzielimy zadania według mocnych stron każdego",
+            "Upieram się, że komputer należy się tylko mnie",
+            "Wychodzę, gdy ktoś szuka zaczepki",
+            "Zgadzam się na film wybrany przez brata, choć chciałem inny"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Na czym polega kompromis?",
+          "options": [
+            "Na rezygnacji ze swoich potrzeb na rzecz drugiej strony",
+            "Na dążeniu do wygranej kosztem drugiej strony",
+            "Na szukaniu rozwiązania dobrego dla obu stron",
+            "Każda strona częściowo ustępuje"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Która strategia daje wynik wygrana-wygrana?",
+          "options": [
+            "Na niepodejmowaniu sporu i wycofaniu się",
+            "Na rezygnacji ze swoich potrzeb na rzecz drugiej strony",
+            "Współpraca",
+            "Na dążeniu do wygranej kosztem drugiej strony"
+          ],
+          "correct": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5. Grupy społeczne",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa mała?",
+          "options": [
+            "Grupa, w której nie wszyscy się znają",
+            "Grupa, której członkowie znają się i kontaktują bezpośrednio, np. rodzina",
+            "Grupa o kontaktach wyłącznie rzeczowych",
+            "Grupa z oficjalnym regulaminem"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa duża?",
+          "options": [
+            "Grupa, w której nie wszyscy się znają, np. naród",
+            "Grupa, w której wszyscy znają się osobiście",
+            "Grupa z bliską, emocjonalną więzią",
+            "Grupa spotykająca się tylko raz"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa pierwotna?",
+          "options": [
+            "Grupa o kontaktach rzeczowych i celowych",
+            "Grupa, w której nie wszyscy się znają",
+            "Grupa istniejąca bardzo krótko",
+            "Grupa z bliską, emocjonalną i długotrwałą więzią, np. rodzina"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa wtórna?",
+          "options": [
+            "Grupa z bliską, emocjonalną i długotrwałą więzią",
+            "Grupa, do której należymy od urodzenia",
+            "Grupa o kontaktach rzeczowych i celowych, np. pracownicy dużej firmy",
+            "Grupa bez żadnego wspólnego celu"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa formalna?",
+          "options": [
+            "Grupa bez oficjalnych reguł",
+            "Grupa z ustalonymi zasadami i strukturą, np. klasa lub partia",
+            "Grupa z bliską więzią emocjonalną",
+            "Przypadkowi ludzie na przystanku"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest grupa nieformalna?",
+          "options": [
+            "Grupa bez oficjalnych reguł, np. paczka znajomych",
+            "Grupa z ustalonymi zasadami i strukturą",
+            "Grupa, w której nie wszyscy się znają",
+            "Grupa powołana przez urząd"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład grupy trwałej",
+          "options": [
+            "Uczestnicy wycieczki",
+            "Kolejka w sklepie",
+            "Publiczność na koncercie",
+            "Rodzina"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład grupy krótkotrwałej",
+          "options": [
+            "Rodzina",
+            "Naród",
+            "Uczestnicy wycieczki",
+            "Krewni"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Według jakich kryteriów dzielimy grupy społeczne?",
+          "options": [
+            "Płeć, wiek, wzrost członków",
+            "Wielkość, rodzaj i długość kontaktu, stopień formalności",
+            "Dziedziczenie i sprawowanie władzy",
+            "Poglądy, religia, dochody"
+          ],
+          "correct": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "6. Komunikacja",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Co to jest komunikacja?",
+          "options": [
+            "Przekazywanie informacji między nadawcą a odbiorcą",
+            "Rozstrzyganie sporu przez arbitra",
+            "Nasilanie się konfliktu",
+            "Przynależność do grupy"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień elementy procesu komunikacji",
+          "answers": [
+            "Nadawca, komunikat, kanał, odbiorca, informacja zwrotna"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Kto to jest nadawca?",
+          "options": [
+            "Osoba, która przyjmuje komunikat",
+            "Osoba rozstrzygająca spór",
+            "Osoba, która przekazuje komunikat",
+            "Sposób przekazania wiadomości"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Kto to jest odbiorca?",
+          "options": [
+            "Osoba, która przekazuje komunikat",
+            "Osoba, która przyjmuje komunikat",
+            "Osoba pomagająca w mediacji",
+            "Treść wiadomości"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest informacja zwrotna?",
+          "options": [
+            "Reakcja odbiorcy na komunikat",
+            "Treść wysłana przez nadawcę",
+            "Kanał przekazu",
+            "Zakłócenie utrudniające odbiór"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest komunikacja werbalna?",
+          "options": [
+            "Przekazywanie informacji bez słów",
+            "Komunikacja wyłącznie na piśmie",
+            "Komunikacja za pomocą gestów i mimiki",
+            "Komunikacja za pomocą słów, mówionych lub pisanych"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Jakie są typy komunikacji werbalnej?",
+          "options": [
+            "Mimiczna i gestowa",
+            "Formalna i nieformalna",
+            "Ustna i pisemna",
+            "Pierwotna i wtórna"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest komunikacja niewerbalna?",
+          "options": [
+            "Przekazywanie informacji za pomocą słów mówionych",
+            "Przekazywanie informacji bez słów",
+            "Przekazywanie informacji na piśmie",
+            "Rozmowa przez telefon"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykłady komunikacji niewerbalnej",
+          "answers": [
+            "Mimika, gesty, postawa ciała, kontakt wzrokowy, dystans, dotyk"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Czy ton głosu to komunikat werbalny czy niewerbalny?",
+          "options": [
+            "Werbalny",
+            "Ani taki, ani taki, to nie jest komunikat",
+            "Werbalny, ale tylko przy krzyku",
+            "Niewerbalny"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są bariery komunikacyjne?",
+          "options": [
+            "Sposoby obniżania napięcia",
+            "Elementy potrzebne w każdej rozmowie",
+            "Czynniki utrudniające lub uniemożliwiające porozumienie",
+            "Reakcje odbiorcy na komunikat"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykłady barier w zachowaniu rozmówcy",
+          "answers": [
+            "Krytykowanie, przerywanie, wyśmiewanie, rozkazywanie, bagatelizowanie"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj przykłady innych barier komunikacyjnych",
+          "answers": [
+            "Hałas, różnice językowe, stereotypy, silne emocje"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "7. Negocjacje, mediacje i konflikt",
+      "questions": [
+        {
+          "type": "single",
+          "prompt": "Co to są negocjacje?",
+          "options": [
+            "Rozwiązywanie sporu z pomocą bezstronnej osoby, która nie narzuca decyzji",
+            "Spór rozstrzyga wybrany arbiter, którego decyzja zwykle wiąże strony",
+            "Wycofanie się jednej ze stron",
+            "Rozmowy stron konfliktu, które same szukają porozumienia"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są mediacje?",
+          "options": [
+            "Rozmowy stron konfliktu, które same szukają porozumienia",
+            "Spór rozstrzyga wybrany arbiter, którego decyzja zwykle wiąże strony",
+            "Rozwiązywanie sporu z pomocą bezstronnej osoby, która nie narzuca decyzji",
+            "Ustąpienie jednej strony dla świętego spokoju"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest arbitraż?",
+          "options": [
+            "Rozmowy stron konfliktu, które same szukają porozumienia",
+            "Spór rozstrzyga wybrany arbiter, którego decyzja zwykle wiąże strony",
+            "Rozwiązywanie sporu z pomocą bezstronnej osoby, która nie narzuca decyzji",
+            "Strony unikają tematu, aż spór wygaśnie"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Kto decyduje o wyniku mediacji?",
+          "options": [
+            "Strony konfliktu",
+            "Mediator",
+            "Arbiter",
+            "Sąd"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Kto decyduje o wyniku arbitrażu?",
+          "options": [
+            "Strony konfliktu",
+            "Mediator",
+            "Świadkowie",
+            "Arbiter"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Czym różni się mediator od arbitra?",
+          "options": [
+            "Mediator wydaje decyzję, a arbiter tylko pomaga",
+            "Mediator reprezentuje jedną ze stron, a arbiter obie",
+            "Mediator tylko pomaga w porozumieniu, a arbiter wydaje decyzję",
+            "Niczym, obaj narzucają rozwiązanie"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień zasady mediacji",
+          "answers": [
+            "Dobrowolność, bezstronność i neutralność mediatora, poufność"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień zasady negocjacji",
+          "answers": [
+            "Słuchanie, szacunek, oddzielanie ludzi od problemu, skupienie na interesach"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień zasady arbitrażu",
+          "answers": [
+            "Zgoda na arbitra, jego bezstronność, wysłuchanie obu stron, uznanie wyroku"
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Wymień etapy przebiegu konfliktu",
+          "answers": [
+            "Sprzeczność, napięcie, incydent, eskalacja, kulminacja, wyciszenie, rozwiązanie"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest eskalacja konfliktu?",
+          "options": [
+            "Wyciszenie sporu",
+            "Nasilanie się sporu",
+            "Rozwiązanie sporu",
+            "Pierwsza sprzeczność między stronami"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest kulminacja konfliktu?",
+          "options": [
+            "Moment największego natężenia sporu",
+            "Początek sprzeczności",
+            "Moment pogodzenia stron",
+            "Stopniowe wygasanie emocji"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Jakie źródła konfliktu wskazuje koło Moore'a?",
+          "answers": [
+            "Relacje, dane, interesy, struktura, wartości"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "8. Złość",
+      "questions": [
+        {
+          "type": "open",
+          "prompt": "Jakie są trzy etapy procesu powstawania złości?",
+          "answers": [
+            "Wyzwalacz, sygnały złości, reakcja agresywna"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to jest wyzwalacz złości?",
+          "options": [
+            "Sposób obniżenia napięcia",
+            "Zdarzenie lub myśl, która uruchamia złość",
+            "Reakcja ciała ostrzegająca przed złością",
+            "Agresywne zachowanie"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład wyzwalacza zewnętrznego",
+          "options": [
+            "Ktoś mnie obraża lub popycha",
+            "Myśl: on robi to specjalnie",
+            "Mój niepokój przed sprawdzianem",
+            "Wspomnienie dawnej kłótni"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Podaj przykład wyzwalacza wewnętrznego",
+          "options": [
+            "Ktoś mnie obraża lub popycha",
+            "Ktoś zabiera mi telefon",
+            "Głośny hałas za oknem",
+            "Myśl: on robi to specjalnie"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są sygnały złości?",
+          "options": [
+            "Zdarzenia, które uruchamiają złość",
+            "Sposoby opanowania złości",
+            "Reakcje organizmu ostrzegające, że narasta w nas złość",
+            "Skutki agresywnego zachowania"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj trzy sygnały złości",
+          "answers": [
+            "Przyspieszone bicie serca, zaciśnięte pięści, czerwienienie się"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Co to są reduktory złości?",
+          "options": [
+            "Sposoby obniżenia napięcia i opanowania złości",
+            "Zdarzenia, które uruchamiają złość",
+            "Reakcje organizmu ostrzegające o złości",
+            "Sposoby wygrywania kłótni"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "type": "open",
+          "prompt": "Podaj trzy reduktory złości",
+          "answers": [
+            "Głębokie oddychanie, liczenie wstecz, wyobrażanie sobie czegoś przyjemnego"
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "Kiedy najlepiej użyć reduktora złości?",
+          "options": [
+            "Dopiero po wybuchu agresji",
+            "Tylko następnego dnia",
+            "Gdy zauważymy sygnały złości, zanim dojdzie do reakcji agresywnej",
+            "Zanim pojawi się jakikolwiek wyzwalacz w ciągu dnia"
+          ],
+          "correct": [
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}
