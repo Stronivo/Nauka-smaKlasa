@@ -8,7 +8,7 @@ Osobista aplikacja do nauki dla ósmej klasy. Działa w przeglądarce i offline 
 - 7 typów pytań, tryby Nauka, Quiz, Test, Powtórka i Egzamin
 - XP, poziomy, odznaki, serie i wykresy postępów
 - Eksport i import kopii zapasowej (ZIP)
-- Na start gotowe działy: Biologia · Genetyka (100 pytań) i WOS · Człowiek i społeczeństwo (102 pytania), dodawane do każdego profilu
+- Na start gotowe działy: Biologia · Genetyka (100 pytań), WOS · Człowiek i społeczeństwo (102) i Geografia · Afryka (214), dodawane do każdego profilu
 
 ## Uruchomienie
 

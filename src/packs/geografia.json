@@ -1,0 +1,2733 @@
+{
+  "format": "centrum-nauki-pack",
+  "version": 1,
+  "id": "geografia-8-afryka",
+  "title": "Geografia: Afryka",
+  "subject": {
+    "name": "Geografia",
+    "icon": "Globe",
+    "color": "teal"
+  },
+  "section": "Afryka",
+  "topics": [
+    {
+      "name": "1. Środowisko przyrodnicze Afryki",
+      "questions": [
+        {
+          "prompt": "Na ilu półkulach leży Afryka?",
+          "type": "single",
+          "options": [
+            "Na trzech",
+            "Na jednej",
+            "Na wszystkich czterech",
+            "Na dwóch"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Które dwie linie przebiegają przez Afrykę?",
+          "type": "single",
+          "options": [
+            "Koło podbiegunowe i równik",
+            "Południk 180° i zwrotnik Raka",
+            "Oba koła podbiegunowe",
+            "Równik i południk 0°"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Równik przecina linię łączącą północny i południowy kraniec Afryki niemal w połowie.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Dlatego strefy klimatyczne układają się prawie symetrycznie."
+        },
+        {
+          "prompt": "Jakim kontynentem pod względem ukształtowania powierzchni jest Afryka?",
+          "type": "single",
+          "options": [
+            "Nizinnym",
+            "Wyżynnym",
+            "Depresyjnym",
+            "Górzystym w całości"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaka część powierzchni Afryki leży na wysokości od 300 do 2000 m n.p.m.?",
+          "type": "single",
+          "options": [
+            "Mniej niż 10%",
+            "Około 40%",
+            "Ponad 75%",
+            "Około 25%"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Ile wynosi średnia wysokość Afryki?",
+          "type": "single",
+          "options": [
+            "1200 m n.p.m.",
+            "658 m n.p.m.",
+            "300 m n.p.m.",
+            "2000 m n.p.m."
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Zaznacz największe wyżyny Afryki.",
+          "type": "multi",
+          "options": [
+            "Kotlina Konga",
+            "Góry Atlas",
+            "Wyżyna Abisyńska",
+            "Wyżyna Wschodnioafrykańska"
+          ],
+          "correct": [
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Największe wyżyny Afryki znajdują się na [[wschodzie]] kontynentu.",
+          "type": "fill"
+        },
+        {
+          "prompt": "Co to jest kotlina?",
+          "type": "open",
+          "answers": [
+            "Obniżenie terenu otoczone ze wszystkich stron przez wzniesienia"
+          ],
+          "keywords": [
+            "obniżenie",
+            "otoczone",
+            "wzniesienia"
+          ]
+        },
+        {
+          "prompt": "Zaznacz największe kotliny Afryki.",
+          "type": "multi",
+          "options": [
+            "Kotlina Czadu",
+            "Kalahari",
+            "Wyżyna Abisyńska",
+            "Góry Smocze",
+            "Kotlina Konga"
+          ],
+          "correct": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "prompt": "Gdzie leżą góry Atlas?",
+          "type": "single",
+          "options": [
+            "Na południu Afryki",
+            "W Kotlinie Konga",
+            "Na północy Afryki",
+            "Na Madagaskarze"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Które góry leżą na południu Afryki?",
+          "type": "multi",
+          "options": [
+            "Góry Przylądkowe",
+            "Atlas",
+            "Góry Smocze"
+          ],
+          "correct": [
+            0,
+            2
+          ]
+        },
+        {
+          "prompt": "Jak nazywa się najwyższy szczyt Afryki?",
+          "type": "single",
+          "options": [
+            "Elgon",
+            "Kibo",
+            "Batian",
+            "Ras Daszan"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaką wysokość ma Kibo?",
+          "type": "single",
+          "options": [
+            "6671 m n.p.m.",
+            "5199 m n.p.m.",
+            "4550 m n.p.m.",
+            "5895 m n.p.m."
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Kibo leży w masywie wulkanicznym [[Kilimandżaro]].",
+          "type": "fill"
+        },
+        {
+          "prompt": "Co ciągnie się wzdłuż wybrzeży Afryki?",
+          "type": "single",
+          "options": [
+            "System rowów",
+            "Łańcuch wysokich gór",
+            "Wąski pas nizin",
+            "Szeroki pas wyżyn"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Kalahari to obszar bezodpływowy.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Wody powierzchniowe nie odpływają stamtąd do oceanu."
+        },
+        {
+          "prompt": "Która rzeka tworzy największą deltę śródlądową świata?",
+          "type": "single",
+          "options": [
+            "Nil",
+            "Zambezi",
+            "Okawango",
+            "Niger"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Jak nazywa się największa pustynia świata?",
+          "type": "single",
+          "options": [
+            "Kalahari",
+            "Gobi",
+            "Namib",
+            "Sahara"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaką część Afryki zajmuje Sahara?",
+          "type": "single",
+          "options": [
+            "Ponad 1/4",
+            "Około 1/10",
+            "Ponad połowę",
+            "Około 3/4"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Sahara składa się głównie z piaszczystych wydm.",
+          "type": "truefalse",
+          "correct": [
+            0
+          ],
+          "explanation": "Przeważają powierzchnie skalne, wydm jest zdecydowanie mniej."
+        },
+        {
+          "prompt": "Skąd dokąd ciągną się Wielkie Rowy Afrykańskie?",
+          "type": "single",
+          "options": [
+            "Od rzeki Zambezi po Morze Czerwone",
+            "Od Nigru po Góry Smocze",
+            "Od Nilu po Kongo",
+            "Od Atlasu po Saharę"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Co występuje w obrębie Wielkich Rowów Afrykańskich?",
+          "type": "multi",
+          "options": [
+            "Lądolody",
+            "Aktywne i wygasłe wulkany",
+            "Duże jeziora tektoniczne",
+            "Uskoki"
+          ],
+          "correct": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Dlaczego powstały Wielkie Rowy Afrykańskie?",
+          "type": "open",
+          "answers": [
+            "Wskutek pęknięcia płyty litosfery, na której leży Afryka"
+          ],
+          "keywords": [
+            "pęknięcie",
+            "płyty"
+          ]
+        },
+        {
+          "prompt": "Dlaczego wschodnia część Afryki może się kiedyś oderwać?",
+          "type": "open",
+          "answers": [
+            "Płyta litosfery pęka i rozsuwa się wzdłuż Wielkich Rowów"
+          ],
+          "keywords": [
+            "płyta",
+            "rozsuwa"
+          ]
+        },
+        {
+          "prompt": "Jakie czynniki wpływają na klimat Afryki?",
+          "type": "multi",
+          "options": [
+            "Lądolód",
+            "Położenie geograficzne",
+            "Wysokość nad poziomem morza",
+            "Prądy morskie"
+          ],
+          "correct": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Co ma największy wpływ na klimat Afryki?",
+          "type": "single",
+          "options": [
+            "Roślinność",
+            "Prądy morskie",
+            "Wysokość nad poziomem morza",
+            "Położenie geograficzne"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Dopasuj część Afryki do strefy klimatów.",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "Środek kontynentu",
+              "right": "równikowe"
+            },
+            {
+              "left": "Obszary przy zwrotnikach",
+              "right": "zwrotnikowe"
+            },
+            {
+              "left": "Północne i południowe krańce",
+              "right": "podzwrotnikowe"
+            }
+          ]
+        },
+        {
+          "prompt": "Który zimny prąd przyczynił się do powstania pustyni Namib?",
+          "type": "single",
+          "options": [
+            "Prąd Benguelski",
+            "Prąd Gwinejski",
+            "Prąd Mozambicki",
+            "Prąd Agulhas"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Jak działa Prąd Mozambicki?",
+          "type": "single",
+          "options": [
+            "Zmniejsza opady na południowym zachodzie",
+            "Zwiększa opady na południowo-wschodnim wybrzeżu",
+            "Tworzy pustynię Namib",
+            "Obniża temperaturę na północy"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Prąd Benguelski obniża temperaturę i zmniejsza opady.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "To zimny prąd u południowo-zachodnich wybrzeży."
+        },
+        {
+          "prompt": "Dlaczego na szczycie Kilimandżaro są lodowce, choć leży blisko równika?",
+          "type": "open",
+          "answers": [
+            "Bo wraz z wysokością nad poziomem morza klimat jest chłodniejszy"
+          ],
+          "keywords": [
+            "wysokość",
+            "chłodniej"
+          ]
+        },
+        {
+          "prompt": "Co uprawia się na stokach Kilimandżaro do 2000 m n.p.m.?",
+          "type": "single",
+          "options": [
+            "Daktyle i oliwki",
+            "Pszenicę i żyto",
+            "Sorgo i proso",
+            "Bananowce i kawowce"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Co to jest cyrkulacja powietrza?",
+          "type": "open",
+          "answers": [
+            "Układ ruchów powietrza w atmosferze"
+          ],
+          "keywords": [
+            "ruch",
+            "powietrze",
+            "atmosfera"
+          ]
+        },
+        {
+          "prompt": "Jaka siła napędza cyrkulację w strefie międzyzwrotnikowej?",
+          "type": "single",
+          "options": [
+            "Ruchy płyt litosfery",
+            "Energia słoneczna",
+            "Siła pływów",
+            "Prądy morskie"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaka część Afryki leży między zwrotnikami?",
+          "type": "single",
+          "options": [
+            "Około 50%",
+            "Około 80%",
+            "Około 30%",
+            "Całość"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Co dzieje się z powietrzem nad równikiem?",
+          "type": "single",
+          "options": [
+            "Płynie ku biegunom przy ziemi",
+            "Opada i tworzy wyż",
+            "Stoi w miejscu",
+            "Unosi się i tworzy niż"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Ułóż etapy cyrkulacji w strefie międzyzwrotnikowej.",
+          "type": "order",
+          "options": [
+            "Ciepłe i wilgotne powietrze unosi się nad równikiem",
+            "Powietrze ochładza się i powstają deszcze zenitalne",
+            "Chłodne i suche powietrze płynie ku zwrotnikom",
+            "Powietrze opada i tworzą się wyże zwrotnikowe",
+            "Pasaty wieją od zwrotników ku równikowi"
+          ]
+        },
+        {
+          "prompt": "Jak nazywają się deszcze powstające nad równikiem?",
+          "type": "single",
+          "options": [
+            "Deszcze zenitalne",
+            "Deszcze monsunowe",
+            "Deszcze orograficzne",
+            "Deszcze frontowe"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Jak nazywają się stałe wiatry wiejące od zwrotników ku równikowi?",
+          "type": "open",
+          "answers": [
+            "pasaty",
+            "pasat"
+          ],
+          "keywords": []
+        },
+        {
+          "prompt": "Co wywołuje pasaty?",
+          "type": "open",
+          "answers": [
+            "Różnica ciśnień między wyżami zwrotnikowymi a niżem równikowym"
+          ],
+          "keywords": [
+            "różnica",
+            "ciśnień",
+            "wyż",
+            "niż"
+          ]
+        },
+        {
+          "prompt": "W którą stronę odchylają się pasaty na półkuli północnej?",
+          "type": "single",
+          "options": [
+            "W prawo",
+            "W lewo",
+            "Wcale się nie odchylają",
+            "Prosto na północ"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "W którą stronę odchylają się pasaty na półkuli południowej?",
+          "type": "single",
+          "options": [
+            "Wcale się nie odchylają",
+            "W prawo",
+            "Prosto na południe",
+            "W lewo"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Pasaty odchylają się z powodu ruchu [[obrotowego]] Ziemi.",
+          "type": "fill"
+        },
+        {
+          "prompt": "Gdzie w Afryce opady są najwyższe?",
+          "type": "single",
+          "options": [
+            "W okolicach zwrotników",
+            "W okolicach równika",
+            "Na północnym krańcu",
+            "Na Saharze"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Ile wynoszą opady w okolicach zwrotników?",
+          "type": "single",
+          "options": [
+            "Około 800 mm",
+            "1000–2000 mm",
+            "2000–3000 mm",
+            "Nawet poniżej 100 mm"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "W czerwcu strefa deszczów zenitalnych przesuwa się na północ od równika.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Słońce góruje wtedy w okolicach zwrotnika Raka."
+        },
+        {
+          "prompt": "W grudniu strefa deszczów zenitalnych przesuwa się na północ.",
+          "type": "truefalse",
+          "correct": [
+            0
+          ],
+          "explanation": "W grudniu przesuwa się na południe, ku zwrotnikowi Koziorożca."
+        },
+        {
+          "prompt": "Jakie dwie pory roku występują na obszarach okołorównikowych?",
+          "type": "open",
+          "answers": [
+            "Pora sucha i pora deszczowa"
+          ],
+          "keywords": [
+            "sucha",
+            "deszczowa"
+          ]
+        },
+        {
+          "prompt": "Od czego zależy typ roślinności w Afryce?",
+          "type": "open",
+          "answers": [
+            "Od ilości opadów"
+          ],
+          "keywords": [
+            "opady"
+          ]
+        },
+        {
+          "prompt": "Strefy klimatyczno-roślinno-glebowe układają się niemal symetrycznie względem równika.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Wynika to z położenia kontynentu."
+        },
+        {
+          "prompt": "Dopasuj strefę do gleb.",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "Lasy równikowe",
+              "right": "czerwonożółte ferralitowe"
+            },
+            {
+              "left": "Sawanny",
+              "right": "cynamonowoczerwone i czerwonobure"
+            },
+            {
+              "left": "Pustynie",
+              "right": "szaroziemy, buroziemy i pustynne"
+            },
+            {
+              "left": "Strefa śródziemnomorska",
+              "right": "cynamonowe"
+            }
+          ]
+        },
+        {
+          "prompt": "Dopasuj stację do strefy.",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "Kisangani",
+              "right": "lasy równikowe"
+            },
+            {
+              "left": "Niamey",
+              "right": "sawanny"
+            },
+            {
+              "left": "Bilma",
+              "right": "pustynie"
+            },
+            {
+              "left": "Tunis",
+              "right": "strefa śródziemnomorska"
+            }
+          ]
+        },
+        {
+          "prompt": "Jaka formacja trawiasta występuje w klimacie podrównikowym?",
+          "type": "single",
+          "options": [
+            "Sawanna",
+            "Tajga",
+            "Makia",
+            "Tundra"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Jak nazywają się wiecznie zielone, twardolistne zarośla w strefie śródziemnomorskiej?",
+          "type": "single",
+          "options": [
+            "Step",
+            "Sawanna",
+            "Makia",
+            "Namorzyny"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "W którym klimacie powstała Sahara?",
+          "type": "single",
+          "options": [
+            "Równikowym wilgotnym",
+            "Podzwrotnikowym morskim",
+            "Zwrotnikowym suchym",
+            "Podrównikowym"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Gdzie sieć rzeczna Afryki jest najgęstsza?",
+          "type": "single",
+          "options": [
+            "Na Saharze",
+            "W klimacie śródziemnomorskim",
+            "W zasięgu klimatu równikowego",
+            "Na Kalahari"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Która rzeka Afryki ma najwięcej wody?",
+          "type": "single",
+          "options": [
+            "Nil",
+            "Zambezi",
+            "Kongo",
+            "Niger"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Która rzeka jest najdłuższa w Afryce?",
+          "type": "single",
+          "options": [
+            "Nil",
+            "Niger",
+            "Kongo",
+            "Zambezi"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Jaką długość ma Nil?",
+          "type": "single",
+          "options": [
+            "4700 km",
+            "3000 km",
+            "8500 km",
+            "6671 km"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Dlaczego Nil nie wysycha, płynąc przez Saharę?",
+          "type": "open",
+          "answers": [
+            "Bierze początek w wilgotnej strefie równikowej i jest stale zasilany obfitymi opadami"
+          ],
+          "keywords": [
+            "równikowej",
+            "opady"
+          ]
+        },
+        {
+          "prompt": "Które rzeki mają duże wahania stanu wody przez porę suchą i deszczową?",
+          "type": "multi",
+          "options": [
+            "Niger",
+            "Kongo",
+            "Zambezi"
+          ],
+          "correct": [
+            0,
+            2
+          ]
+        },
+        {
+          "prompt": "Jak nazywają się suche koryta rzek w Afryce?",
+          "type": "open",
+          "answers": [
+            "wadi",
+            "uedy"
+          ],
+          "keywords": []
+        },
+        {
+          "prompt": "Co to jest rzeka epizodyczna?",
+          "type": "open",
+          "answers": [
+            "Rzeka płynąca sporadycznie, po ulewnych deszczach, przez krótki czas"
+          ],
+          "keywords": [
+            "sporadycznie",
+            "deszcz"
+          ]
+        },
+        {
+          "prompt": "Czym są rzeki okresowe?",
+          "type": "open",
+          "answers": [
+            "Rzeki, których koryta wypełniają się wodą tylko w porze deszczowej"
+          ],
+          "keywords": [
+            "pora",
+            "deszczowa"
+          ]
+        },
+        {
+          "prompt": "Zaznacz duże jeziora wschodniej Afryki.",
+          "type": "multi",
+          "options": [
+            "Jezioro Wiktorii",
+            "Niasa",
+            "Bajkał",
+            "Tanganika"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "O ile zmniejszyło się jezioro Czad w ciągu ostatnich 50 lat?",
+          "type": "single",
+          "options": [
+            "O 95%",
+            "O 30%",
+            "O 10%",
+            "O 50%"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Dlaczego jezioro Czad się kurczy?",
+          "type": "open",
+          "answers": [
+            "Przez susze i kanały nawadniające pola"
+          ],
+          "keywords": [
+            "susze",
+            "nawadniające"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2. Rolnictwo Afryki",
+      "questions": [
+        {
+          "prompt": "Jaki odsetek pracujących w wielu krajach Afryki zatrudnia rolnictwo?",
+          "type": "single",
+          "options": [
+            "Około 35%",
+            "Około 20%",
+            "Ponad 60%",
+            "Około 5%"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Afryka jest jednym z największych importerów żywności na świecie.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Rolnictwo nie zaspokaja potrzeb rosnącej liczby ludności."
+        },
+        {
+          "prompt": "Co dla rolników oznacza długi okres wegetacyjny w Afryce?",
+          "type": "open",
+          "answers": [
+            "Rośliny rosną cały rok i można mieć zbiory nawet cztery razy w roku"
+          ],
+          "keywords": [
+            "cały",
+            "rok",
+            "zbiory"
+          ]
+        },
+        {
+          "prompt": "Jakie warunki przyrodnicze utrudniają rolnictwo w Afryce?",
+          "type": "multi",
+          "options": [
+            "Krótki okres wegetacyjny",
+            "Mało żyzne gleby",
+            "Niedostatek wody",
+            "Częste susze"
+          ],
+          "correct": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Gdzie znajduje się około 60% ziem uprawnych Afryki?",
+          "type": "single",
+          "options": [
+            "Na Saharze",
+            "Na południowym zachodzie",
+            "We wschodniej i środkowej części",
+            "Na północy"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Jaki szkodnik z Ameryki niszczy w Afryce kukurydzę i sorgo?",
+          "type": "single",
+          "options": [
+            "Sówka liści kukurydzy",
+            "Mszyca zbożowa",
+            "Kornik drukarz",
+            "Stonka ziemniaczana"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Zaznacz pozaprzyrodnicze bariery rozwoju rolnictwa.",
+          "type": "multi",
+          "options": [
+            "Słabe gleby",
+            "Konflikty zbrojne",
+            "Susze",
+            "Brak pieniędzy na inwestycje",
+            "Prymitywne metody uprawy"
+          ],
+          "correct": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Wielu ekspertów uważa, że główną barierą rozwoju rolnictwa Afryki są warunki pozaprzyrodnicze.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Afryka ma duży potencjał i mogłaby być spichlerzem świata."
+        },
+        {
+          "prompt": "Po czym poznać niski poziom rolnictwa w wielu krajach Afryki?",
+          "type": "multi",
+          "options": [
+            "Małe zużycie nawozów",
+            "Powszechne ulepszone odmiany",
+            "Mało maszyn",
+            "Znikomy udział nawadniania"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Jakie gospodarstwa przeważają w Afryce?",
+          "type": "single",
+          "options": [
+            "Małe, rodzinne",
+            "Wielkie spółdzielnie",
+            "Państwowe kombinaty",
+            "Zmechanizowane farmy"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Dlaczego nieustalona przynależność gruntów szkodzi rolnikom?",
+          "type": "open",
+          "answers": [
+            "Utrudnia uzyskanie kredytu i rozwój gospodarstwa"
+          ],
+          "keywords": [
+            "kredyt"
+          ]
+        },
+        {
+          "prompt": "Jak wojny wpływają na rolnictwo?",
+          "type": "open",
+          "answers": [
+            "Ludność przerywa prace polowe i ucieka, a uprawy są niszczone"
+          ],
+          "keywords": [
+            "uciekają",
+            "uprawy",
+            "niszczone"
+          ]
+        },
+        {
+          "prompt": "W którym z krajów udział rolnictwa w zatrudnieniu był w 2020 r. najwyższy?",
+          "type": "single",
+          "options": [
+            "Czad",
+            "Tunezja",
+            "RPA",
+            "Botswana"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "W którym z krajów udział rolnictwa w zatrudnieniu był w 2020 r. najniższy?",
+          "type": "single",
+          "options": [
+            "Kenia",
+            "Etiopia",
+            "Niger",
+            "RPA"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jakie dwa typy rolnictwa występują głównie w Afryce Zachodniej?",
+          "type": "multi",
+          "options": [
+            "Plantacyjne",
+            "Szklarniowe",
+            "Ekstensywny chów reniferów",
+            "Żarowo-odłogowe"
+          ],
+          "correct": [
+            0,
+            3
+          ]
+        },
+        {
+          "prompt": "Na czym polega rolnictwo żarowo-odłogowe?",
+          "type": "open",
+          "answers": [
+            "Na wypalaniu lasu lub sawanny, by uzyskać pole, a po kilku latach wypala się następne"
+          ],
+          "keywords": [
+            "wypalanie",
+            "pole"
+          ]
+        },
+        {
+          "prompt": "Rolnictwo żarowo-odłogowe służy głównie produkcji żywności dla miejscowej ludności.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "To rolnictwo prymitywne na małych polach."
+        },
+        {
+          "prompt": "Jaką powierzchnię mają zwykle pola uzyskane z wypalania lasów?",
+          "type": "single",
+          "options": [
+            "100–200 ha",
+            "1–2 ha",
+            "Ponad 1000 ha",
+            "20–50 ha"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Co to jest plantacja?",
+          "type": "open",
+          "answers": [
+            "Wielkoobszarowe gospodarstwo z monokulturą, produkujące na sprzedaż"
+          ],
+          "keywords": [
+            "gospodarstwo",
+            "monokultura"
+          ]
+        },
+        {
+          "prompt": "Co to jest monokultura upraw?",
+          "type": "open",
+          "answers": [
+            "Wieloletnia uprawa jednego rodzaju rośliny na tym samym obszarze"
+          ],
+          "keywords": [
+            "jednego",
+            "rośliny",
+            "obszarze"
+          ]
+        },
+        {
+          "prompt": "Większość produkcji z plantacji w Afryce trafia na eksport.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Dlatego nie poprawia bezpośrednio wyżywienia mieszkańców."
+        },
+        {
+          "prompt": "Do kogo najczęściej należą plantacje?",
+          "type": "single",
+          "options": [
+            "Do nomadów",
+            "Do szkół rolniczych",
+            "Do małych rodzin",
+            "Do zamożnych obywateli lub zagranicznych firm"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jak rolnictwo plantacyjne szkodzi środowisku?",
+          "type": "multi",
+          "options": [
+            "Spadek żyzności przez monokulturę",
+            "Wycinanie lasów",
+            "Wypalanie pól co roku przez nomadów",
+            "Dużo nawozów sztucznych i środków ochrony roślin"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Co dotyczy wpływu rolnictwa żarowo-odłogowego na środowisko?",
+          "type": "multi",
+          "options": [
+            "Mało nawozów sztucznych",
+            "Duże ilości pestycydów",
+            "Szybsza erozja gleb",
+            "Użyźnianie gleby popiołem"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Dlaczego użyźnianie popiołem jest kwestionowaną zaletą?",
+          "type": "open",
+          "answers": [
+            "Podczas wypalania giną organizmy, które poprawiają żyzność gleby"
+          ],
+          "keywords": [
+            "giną",
+            "organizmy"
+          ]
+        },
+        {
+          "prompt": "Które zboża są najważniejszymi roślinami żywieniowymi Afryki?",
+          "type": "multi",
+          "options": [
+            "Owies",
+            "Żyto",
+            "Kukurydza",
+            "Sorgo",
+            "Proso"
+          ],
+          "correct": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "W którym kraju arabskim uprawia się głównie pszenicę?",
+          "type": "single",
+          "options": [
+            "W Egipcie",
+            "W Kenii",
+            "W Nigrze",
+            "W Senegalu"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Który kraj jest przykładem uprawy ryżu?",
+          "type": "single",
+          "options": [
+            "Senegal",
+            "Czad",
+            "Tunezja",
+            "Botswana"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Które rośliny, oprócz zbóż, są ważne w Afryce?",
+          "type": "multi",
+          "options": [
+            "Maniok",
+            "Cytrusy",
+            "Bataty",
+            "Buraki cukrowe"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "prompt": "Jakie zwierzęta hoduje się w Afryce przede wszystkim?",
+          "type": "multi",
+          "options": [
+            "Bydło",
+            "Kozy",
+            "Owce",
+            "Trzodę chlewną",
+            "Wielbłądy"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "prompt": "Co stanowi przeważającą część produkcji rolnej Afryki?",
+          "type": "single",
+          "options": [
+            "Produkcja zwierzęca",
+            "Leśnictwo",
+            "Produkcja roślinna",
+            "Rybołówstwo"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Gdzie poza północą i wschodem Afryki uprawia się warzywa?",
+          "type": "open",
+          "answers": [
+            "W przydomowych ogródkach"
+          ],
+          "keywords": [
+            "ogródkach"
+          ]
+        },
+        {
+          "prompt": "Gdzie leży Sahel?",
+          "type": "open",
+          "answers": [
+            "Na południe od Sahary, w pobliżu równoleżnika 15°N"
+          ],
+          "keywords": [
+            "południe",
+            "Sahary"
+          ]
+        },
+        {
+          "prompt": "Ile wynosi roczna suma opadów w Sahelu?",
+          "type": "single",
+          "options": [
+            "2000–3000 mm",
+            "Poniżej 50 mm",
+            "1000–1500 mm",
+            "200–500 mm"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaka roślinność występuje w Sahelu?",
+          "type": "single",
+          "options": [
+            "Tajga",
+            "Kępy traw i pojedyncze akacje",
+            "Gęsty las równikowy",
+            "Makia"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jak nazywa się pasterstwo koczownicze?",
+          "type": "open",
+          "answers": [
+            "nomadyzm"
+          ],
+          "keywords": []
+        },
+        {
+          "prompt": "Na czym polega nomadyzm?",
+          "type": "open",
+          "answers": [
+            "Ludzie przenoszą się ze zwierzętami w poszukiwaniu pastwisk i wody"
+          ],
+          "keywords": [
+            "zwierzętami",
+            "pastwisk"
+          ]
+        },
+        {
+          "prompt": "Jak daleko potrafią wędrować nomadowie w ciągu roku?",
+          "type": "single",
+          "options": [
+            "Około 100 km",
+            "Około 20 km",
+            "Ponad 5000 km",
+            "Nawet 800 km"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jakie zmiany zachodzą w gospodarowaniu w Sahelu?",
+          "type": "open",
+          "answers": [
+            "Pasterstwo koczownicze ustępuje uprawie roli i osiadłemu trybowi życia"
+          ],
+          "keywords": [
+            "uprawa",
+            "osiadły"
+          ]
+        },
+        {
+          "prompt": "Jakie zboża najczęściej uprawia się w Sahelu?",
+          "type": "multi",
+          "options": [
+            "Pszenicę",
+            "Sorgo",
+            "Ryż",
+            "Proso"
+          ],
+          "correct": [
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Co to jest pustynnienie?",
+          "type": "open",
+          "answers": [
+            "Degradacja środowiska na obszarach suchych i półsuchych"
+          ],
+          "keywords": [
+            "degradacja",
+            "suchych"
+          ]
+        },
+        {
+          "prompt": "Co przyspiesza pustynnienie Sahelu?",
+          "type": "multi",
+          "options": [
+            "Intensywniejsza gospodarka rolna",
+            "Wzrost liczby ludności",
+            "Zalesianie",
+            "Pozyskiwanie drewna na opał"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Jakie są przejawy pustynnienia?",
+          "type": "multi",
+          "options": [
+            "Niszczenie roślinności",
+            "Erozja gleb",
+            "Wzrost opadów",
+            "Obniżenie poziomu wód podziemnych"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Podaj naturalną przyczynę pustynnienia.",
+          "type": "open",
+          "answers": [
+            "Zmiany klimatu, np. powtarzające się susze"
+          ],
+          "keywords": [
+            "susze"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3. Przemysł i usługi w Afryce",
+      "questions": [
+        {
+          "prompt": "Ile z 30 państw o najniższym PKB na mieszkańca leży w Afryce?",
+          "type": "single",
+          "options": [
+            "12",
+            "26",
+            "18",
+            "5"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Gabon i Gwinea Równikowa mają wyższe PKB na mieszkańca niż niektóre kraje Europy.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Np. niż Serbia, Białoruś czy Albania."
+        },
+        {
+          "prompt": "Dlaczego kolonialna przeszłość wpływa na gospodarkę Afryki?",
+          "type": "open",
+          "answers": [
+            "Gospodarki są nadal powiązane z polityką dawnych państw kolonialnych, które kupują towary i wpływają na ceny"
+          ],
+          "keywords": [
+            "kolonialnych",
+            "ceny"
+          ]
+        },
+        {
+          "prompt": "Które państwa były kolonizatorami Afryki (przykłady z podręcznika)?",
+          "type": "multi",
+          "options": [
+            "Niemcy",
+            "Francja",
+            "Polska",
+            "Wielka Brytania"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Co ogranicza rozwój nowoczesnych działów gospodarki?",
+          "type": "multi",
+          "options": [
+            "Analfabetyzm",
+            "Brak wykwalifikowanych pracowników",
+            "Brak funduszy",
+            "Zadłużenie zagraniczne",
+            "Brak surowców mineralnych"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Cała Afryka jest pogrążona w wojnach i nigdzie gospodarka nie rozwija się szybko.",
+          "type": "truefalse",
+          "correct": [
+            0
+          ],
+          "explanation": "Są kraje stabilne politycznie i szybko rozwijające się."
+        },
+        {
+          "prompt": "Od kiedy gospodarka państw Afryki dynamicznie się rozwija?",
+          "type": "single",
+          "options": [
+            "Od lat 60. XX wieku",
+            "Od 2020 roku",
+            "Od połowy lat 90. XX wieku",
+            "Od 1945 roku"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Dzięki czemu głównie rozwija się gospodarka państw Afryki?",
+          "type": "open",
+          "answers": [
+            "Dzięki eksportowi surowców mineralnych"
+          ],
+          "keywords": [
+            "eksport",
+            "surowców"
+          ]
+        },
+        {
+          "prompt": "Których surowców Afryka daje około połowę światowej produkcji?",
+          "type": "multi",
+          "options": [
+            "Węgiel brunatny",
+            "Platyna",
+            "Diamenty",
+            "Kobalt",
+            "Chrom"
+          ],
+          "correct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Na które surowce Afryka zaspokaja prawie 1/3 światowego zapotrzebowania?",
+          "type": "multi",
+          "options": [
+            "Uran",
+            "Złoto",
+            "Mangan",
+            "Sól"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "prompt": "Co jeszcze wydobywa się w Afryce w dużych ilościach?",
+          "type": "multi",
+          "options": [
+            "Ropę naftową",
+            "Rudy miedzi",
+            "Bursztyn"
+          ],
+          "correct": [
+            0,
+            1
+          ]
+        },
+        {
+          "prompt": "Dokąd eksportuje się afrykańskie surowce?",
+          "type": "single",
+          "options": [
+            "Do Europy, Azji i Ameryki Północnej",
+            "Tylko do Australii",
+            "Na Antarktydę",
+            "Wyłącznie między krajami Afryki"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Co utrudnia rozwój przemysłu wydobywczego?",
+          "type": "open",
+          "answers": [
+            "Słabo rozwinięta infrastruktura transportowa"
+          ],
+          "keywords": [
+            "infrastruktura",
+            "transportowa"
+          ]
+        },
+        {
+          "prompt": "Jakie jest przetwórstwo przemysłowe w większości państw Afryki?",
+          "type": "single",
+          "options": [
+            "Najnowocześniejsze na świecie",
+            "Jest główną gałęzią gospodarki",
+            "Przestarzałe i mało wydajne",
+            "W pełni zautomatyzowane"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "W których krajach lepiej rozwinęło się przetwórstwo?",
+          "type": "multi",
+          "options": [
+            "Algieria",
+            "Egipt",
+            "Czad",
+            "RPA"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Co obejmuje przetwórstwo w Afryce?",
+          "type": "multi",
+          "options": [
+            "Chemikalia",
+            "Statki kosmiczne",
+            "Artykuły spożywcze",
+            "Odzież i tekstylia",
+            "Metale i wyroby ze stali"
+          ],
+          "correct": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "W których krajach surowce to ponad 90% wartości eksportu?",
+          "type": "single",
+          "options": [
+            "Niger i Rwanda",
+            "Maroko i Tunezja",
+            "Kenia i Seszele",
+            "Angola i Nigeria"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaki jest najważniejszy surowiec eksportowy Angoli?",
+          "type": "single",
+          "options": [
+            "Złoto",
+            "Miedź",
+            "Kakao",
+            "Ropa naftowa"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jakie ryzyko niesie uzależnienie od eksportu surowców?",
+          "type": "open",
+          "answers": [
+            "Dochody państwa zależą od cen surowców na świecie"
+          ],
+          "keywords": [
+            "ceny"
+          ]
+        },
+        {
+          "prompt": "Jaka usługa dynamicznie rozwija się w Afryce?",
+          "type": "single",
+          "options": [
+            "Żegluga kosmiczna",
+            "Telekomunikacja",
+            "Sporty zimowe",
+            "Koleje magnetyczne"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Które firmy inwestowały w afrykańską telekomunikację?",
+          "type": "multi",
+          "options": [
+            "Google",
+            "Microsoft",
+            "Ikea",
+            "Intel",
+            "Huawei"
+          ],
+          "correct": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Podaj przykład, jak aplikacje mobilne pomagają mieszkańcom Afryki.",
+          "type": "open",
+          "answers": [
+            "Ułatwiają diagnozowanie wad wzroku, umawianie wizyt, płatności i zwiększanie dochodów rolników"
+          ],
+          "keywords": [
+            "płatności"
+          ]
+        },
+        {
+          "prompt": "Do czego większość mieszkańców Kenii używa płatności mobilnych?",
+          "type": "single",
+          "options": [
+            "Wyłącznie do zakupów za granicą",
+            "Tylko do gier",
+            "Do głosowania",
+            "Do przesyłania pieniędzy i płacenia rachunków"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Co nadal utrudnia korzystanie z internetu w Afryce?",
+          "type": "multi",
+          "options": [
+            "Drogi internet szerokopasmowy",
+            "Brak prądu",
+            "Brak zasięgu",
+            "Zakaz używania telefonów"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "prompt": "Który kraj miał w 2018 r. największy udział turystyki w PKB?",
+          "type": "single",
+          "options": [
+            "Tunezja",
+            "Kenia",
+            "Seszele",
+            "RPA"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Ile pracujących na Seszelach zatrudniała turystyka przed pandemią?",
+          "type": "single",
+          "options": [
+            "25%",
+            "10%",
+            "95%",
+            "68%"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Który kraj jest dziś najważniejszym partnerem handlowym Afryki?",
+          "type": "single",
+          "options": [
+            "Chiny",
+            "Indie",
+            "Francja",
+            "Stany Zjednoczone"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Gdzie głównie inwestują chińskie firmy?",
+          "type": "multi",
+          "options": [
+            "Kenia",
+            "Islandia",
+            "RPA",
+            "Tanzania"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "W co początkowo inwestowali w Afryce Chińczycy?",
+          "type": "open",
+          "answers": [
+            "W wydobycie surowców i rolnictwo"
+          ],
+          "keywords": [
+            "surowców",
+            "rolnictwo"
+          ]
+        },
+        {
+          "prompt": "Jakie miasta łączy kolej zbudowana w Kenii w 2017 r.?",
+          "type": "single",
+          "options": [
+            "Kair i Aleksandrię",
+            "Lagos i Akrę",
+            "Nairobi i Kampalę",
+            "Mombasę i Nairobi"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "O ile skrócił się przejazd nową koleją w Kenii?",
+          "type": "single",
+          "options": [
+            "Z 24 h do 20 h",
+            "Z 12 h do 4,5 h",
+            "Z 3 h do 1 h",
+            "Z 5 h do 4 h"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Dlaczego państwa dzierżawiące ziemię zagranicznym firmom nie poprawiają przez to wyżywienia?",
+          "type": "open",
+          "answers": [
+            "Plony trafiają na potrzeby krajów dzierżawców"
+          ],
+          "keywords": [
+            "krajów",
+            "dzierżawców"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4. Afryka: głód i niedożywienie",
+      "questions": [
+        {
+          "prompt": "Co to jest niedożywienie?",
+          "type": "open",
+          "answers": [
+            "Stan, gdy przyjmowana wartość kaloryczna jest niższa od zapotrzebowania organizmu"
+          ],
+          "keywords": [
+            "kalorii",
+            "zapotrzebowania"
+          ]
+        },
+        {
+          "prompt": "Co to jest głód?",
+          "type": "open",
+          "answers": [
+            "Stan organizmu spowodowany czasowym brakiem pożywienia"
+          ],
+          "keywords": [
+            "brak",
+            "pożywienia"
+          ]
+        },
+        {
+          "prompt": "Co to jest głód utajony?",
+          "type": "open",
+          "answers": [
+            "Brak określonych składników odżywczych w codziennej diecie"
+          ],
+          "keywords": [
+            "brak",
+            "składników"
+          ]
+        },
+        {
+          "prompt": "Co to jest zapotrzebowanie energetyczne?",
+          "type": "open",
+          "answers": [
+            "Ilość energii, którą trzeba codziennie dostarczyć organizmowi, by procesy życiowe przebiegały prawidłowo"
+          ],
+          "keywords": [
+            "energii",
+            "organizmowi"
+          ]
+        },
+        {
+          "prompt": "Ile kilokalorii dziennie powinien według podręcznika przyjmować dorosły?",
+          "type": "single",
+          "options": [
+            "1200–1400",
+            "4500–5000",
+            "2400–2700",
+            "800–1000"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Od czego zależy zapotrzebowanie energetyczne?",
+          "type": "multi",
+          "options": [
+            "Kolor oczu",
+            "Wiek",
+            "Stan zdrowia",
+            "Rodzaj pracy",
+            "Klimat"
+          ],
+          "correct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Jaka część krajów świata zmaga się z głodem i niedożywieniem?",
+          "type": "single",
+          "options": [
+            "1/3",
+            "Wszystkie",
+            "1/10",
+            "2/3"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Na którym kontynencie leży najwięcej krajów dotkniętych głodem?",
+          "type": "single",
+          "options": [
+            "W Australii",
+            "W Ameryce Południowej",
+            "W Afryce",
+            "W Europie"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Które afrykańskie kraje mocno dotyka głód?",
+          "type": "multi",
+          "options": [
+            "Zimbabwe",
+            "Zambia",
+            "Republika Środkowoafrykańska",
+            "Norwegia",
+            "Czad"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "prompt": "Zaznacz przyrodnicze przyczyny głodu w Afryce.",
+          "type": "multi",
+          "options": [
+            "Ubóstwo",
+            "Susze i powodzie",
+            "Plagi szkodników",
+            "Pustynnienie i słabe gleby",
+            "Konflikty zbrojne"
+          ],
+          "correct": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Zaznacz społeczno-ekonomiczne przyczyny głodu w Afryce.",
+          "type": "multi",
+          "options": [
+            "Susze",
+            "Wysoki przyrost naturalny",
+            "Ubóstwo",
+            "Niski poziom rolnictwa",
+            "Konflikty zbrojne"
+          ],
+          "correct": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Wyjaśnij, jak susza może prowadzić do konfliktu i jeszcze większego głodu.",
+          "type": "open",
+          "answers": [
+            "Susza wywołuje głód, głód prowadzi do napięć i walk, a te dodatkowo ograniczają dostęp do żywności"
+          ],
+          "keywords": [
+            "głód",
+            "konflikt"
+          ]
+        },
+        {
+          "prompt": "Dlaczego wysoki przyrost naturalny sprzyja głodowi?",
+          "type": "open",
+          "answers": [
+            "Trudno wyżywić coraz większą liczbę ludności"
+          ],
+          "keywords": [
+            "ludności"
+          ]
+        },
+        {
+          "prompt": "Który owad tworzy stada niszczące uprawy?",
+          "type": "single",
+          "options": [
+            "Termit",
+            "Komar",
+            "Szarańcza",
+            "Mucha tse-tse"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Ile szarańczy może się pojawić na 1 km²?",
+          "type": "single",
+          "options": [
+            "Około 4 tys.",
+            "Nawet 40 mln",
+            "Około 100 tys.",
+            "Ponad 40 mld"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaki jest najtragiczniejszy skutek głodu?",
+          "type": "open",
+          "answers": [
+            "Śmierć ludzi"
+          ],
+          "keywords": [
+            "śmierć"
+          ]
+        },
+        {
+          "prompt": "Jakie choroby i zaburzenia powoduje niedożywienie?",
+          "type": "multi",
+          "options": [
+            "Niedorozwój u dzieci",
+            "Anemia",
+            "Zanik mięśni",
+            "Kurza ślepota",
+            "Krótkowzroczność od ekranu"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Zła dieta kobiet w ciąży i karmiących zwiększa śmiertelność niemowląt.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "To jeden ze skutków problemów żywieniowych."
+        },
+        {
+          "prompt": "Jak niedożywienie wpływa na gospodarkę państwa?",
+          "type": "open",
+          "answers": [
+            "Ludzie są słabsi i nie mogą wydajnie się uczyć ani pracować"
+          ],
+          "keywords": [
+            "pracować",
+            "uczyć"
+          ]
+        },
+        {
+          "prompt": "Co to jest pomoc humanitarna w czasie głodu?",
+          "type": "open",
+          "answers": [
+            "Dostarczanie żywności do potrzebujących krajów"
+          ],
+          "keywords": [
+            "żywności"
+          ]
+        },
+        {
+          "prompt": "Dlaczego pomoc humanitarna nie powinna trwać zbyt długo?",
+          "type": "open",
+          "answers": [
+            "Obniża aktywność zawodową społeczeństwa"
+          ],
+          "keywords": [
+            "aktywność",
+            "zawodową"
+          ]
+        },
+        {
+          "prompt": "Jakie są długofalowe metody walki z głodem?",
+          "type": "multi",
+          "options": [
+            "Edukowanie rolników",
+            "Lepsza dystrybucja żywności",
+            "Mechanizacja rolnictwa",
+            "Zmniejszanie pól uprawnych",
+            "Nawadnianie i rekultywacja gleb"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "prompt": "Co to jest rekultywacja gleb?",
+          "type": "open",
+          "answers": [
+            "Przywracanie zniszczonym glebom wartości użytkowej"
+          ],
+          "keywords": [
+            "przywracanie",
+            "gleb"
+          ]
+        },
+        {
+          "prompt": "Konflikty zbrojne są jedną z najczęstszych przyczyn niedoboru żywności.",
+          "type": "truefalse",
+          "correct": [
+            1
+          ],
+          "explanation": "Dlatego ważne są pokój i stabilizacja."
+        },
+        {
+          "prompt": "Który kraj najbardziej ucierpiał w klęsce głodu w 2011 r.?",
+          "type": "single",
+          "options": [
+            "Egipt",
+            "Maroko",
+            "Somalia",
+            "RPA"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Do jakich krajów uciekali Somalijczycy w 2011 r.?",
+          "type": "single",
+          "options": [
+            "Do Czadu i Nigru",
+            "Do Kenii i Etiopii",
+            "Do Egiptu i Libii",
+            "Do Angoli i Zambii"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Ilu ludzi zmarło w klęsce głodu w Afryce Wschodniej w 2011 r.?",
+          "type": "single",
+          "options": [
+            "Około 5 mln",
+            "Około 30 tys.",
+            "Około 2 tys.",
+            "Około 260 tys."
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaka część ziem uprawnych w Afryce została według ONZ (2009) zniszczona?",
+          "type": "single",
+          "options": [
+            "Dwie trzecie",
+            "Całość",
+            "Jedna czwarta",
+            "Jedna dziesiąta"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "W jakich latach była największa klęska głodu w Etiopii?",
+          "type": "single",
+          "options": [
+            "1983–1985",
+            "1914–1918",
+            "1999–2001",
+            "2015–2017"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Jak zmienił się odsetek niedożywionych w Etiopii od 1991 do 2017 r.?",
+          "type": "single",
+          "options": [
+            "Spadł z 75% do 20%",
+            "Nie zmienił się",
+            "Spadł z 40% do 35%",
+            "Wzrósł z 20% do 75%"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Co pomogło zmniejszyć głód w Etiopii?",
+          "type": "multi",
+          "options": [
+            "Rozwój gospodarki",
+            "Inwestycje w drogi, rolnictwo, edukację i zdrowie",
+            "Ograniczenie upraw",
+            "Wzrost produkcji rolnej"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Dlaczego susze nadal wywołują głód w Etiopii?",
+          "type": "open",
+          "answers": [
+            "Gospodarka zależy od rolnictwa, a plony od pogody"
+          ],
+          "keywords": [
+            "rolnictwa",
+            "pogody"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5. Kenia i turystyka w Afryce",
+      "questions": [
+        {
+          "prompt": "Gdzie leży Kenia?",
+          "type": "single",
+          "options": [
+            "W zachodniej Afryce nad Atlantykiem",
+            "W północnej Afryce nad Morzem Śródziemnym",
+            "We wschodniej Afryce, po obu stronach równika",
+            "Na południu Afryki"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Jaki ocean oblewa Kenię?",
+          "type": "single",
+          "options": [
+            "Spokojny",
+            "Indyjski",
+            "Atlantycki",
+            "Arktyczny"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaka jest stolica Kenii?",
+          "type": "single",
+          "options": [
+            "Addis Abeba",
+            "Nairobi",
+            "Kampala",
+            "Mombasa"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jakie są języki urzędowe Kenii?",
+          "type": "multi",
+          "options": [
+            "Suahili",
+            "Francuski",
+            "Amharski",
+            "Angielski"
+          ],
+          "correct": [
+            0,
+            3
+          ]
+        },
+        {
+          "prompt": "Jak nazywa się waluta Kenii?",
+          "type": "open",
+          "answers": [
+            "szyling kenijski"
+          ],
+          "keywords": [
+            "szyling"
+          ]
+        },
+        {
+          "prompt": "Jaki jest najwyższy szczyt Kenii?",
+          "type": "single",
+          "options": [
+            "Ras Daszan",
+            "Kibo",
+            "Meru",
+            "Batian"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaką wysokość ma Batian?",
+          "type": "single",
+          "options": [
+            "4550 m n.p.m.",
+            "5199 m n.p.m.",
+            "3200 m n.p.m.",
+            "5895 m n.p.m."
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Fragmenty których jezior leżą w Kenii?",
+          "type": "multi",
+          "options": [
+            "Jezioro Rudolfa",
+            "Tanganika",
+            "Jezioro Wiktorii",
+            "Niasa"
+          ],
+          "correct": [
+            0,
+            2
+          ]
+        },
+        {
+          "prompt": "Co dominuje we wschodniej części Kenii?",
+          "type": "single",
+          "options": [
+            "Lasy równikowe",
+            "Niziny porośnięte sawanną",
+            "Wysokie góry",
+            "Lodowce"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Który rów przecina zachodnią Kenię?",
+          "type": "single",
+          "options": [
+            "Rów Renu",
+            "Rów Abisyński",
+            "Wielki Rów Wschodni",
+            "Rów Mariański"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Jaki klimat ma przeważająca część Kenii?",
+          "type": "single",
+          "options": [
+            "Podrównikowy",
+            "Śródziemnomorski",
+            "Zwrotnikowy suchy",
+            "Umiarkowany"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Dlaczego Kenię nazywa się „Afryką w pigułce”?",
+          "type": "open",
+          "answers": [
+            "Ma dziką przyrodę, różne krajobrazy, plaże i bogatą kulturę"
+          ],
+          "keywords": [
+            "przyroda",
+            "kultura"
+          ]
+        },
+        {
+          "prompt": "Co powodowało spadki ruchu turystycznego w Kenii?",
+          "type": "multi",
+          "options": [
+            "Ebola i COVID-19",
+            "Niestabilność polityczna",
+            "Brak zwierząt",
+            "Zamachy terrorystyczne",
+            "Kryzys gospodarczy"
+          ],
+          "correct": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Od kiedy zaczął rosnąć ruch turystyczny w Kenii?",
+          "type": "single",
+          "options": [
+            "Od XIX wieku",
+            "Od 1960 roku",
+            "Od początku lat 90. XX wieku",
+            "Od 2015 roku"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Który kraj miał w 2018 r. najwięcej turystów zagranicznych?",
+          "type": "single",
+          "options": [
+            "Mauritius",
+            "Maroko",
+            "Kenia",
+            "Algieria"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Ile parków i rezerwatów narodowych ma Kenia?",
+          "type": "single",
+          "options": [
+            "Ponad 50",
+            "Około 15",
+            "Około 5",
+            "Ponad 500"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Który rezerwat w Kenii odwiedza najwięcej turystów?",
+          "type": "single",
+          "options": [
+            "Samburu",
+            "Losai",
+            "Kakamega Forest",
+            "Masai Mara"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Z jakim parkiem w Tanzanii graniczy Masai Mara?",
+          "type": "single",
+          "options": [
+            "Amboseli",
+            "Tsavo",
+            "Aberdare",
+            "Serengeti"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Kiedy w Masai Mara widać wielką migrację gnu i zebr?",
+          "type": "single",
+          "options": [
+            "W styczniu i lutym",
+            "W listopadzie i grudniu",
+            "W lipcu i sierpniu",
+            "W kwietniu i maju"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Które zwierzęta należą do Wielkiej Afrykańskiej Piątki?",
+          "type": "multi",
+          "options": [
+            "Lampart",
+            "Lew",
+            "Żyrafa",
+            "Zebra",
+            "Nosorożec czarny",
+            "Słoń sawannowy",
+            "Bawół"
+          ],
+          "correct": [
+            0,
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "prompt": "Jak po angielsku nazywa się Wielka Afrykańska Piątka?",
+          "type": "open",
+          "answers": [
+            "Big Five"
+          ],
+          "keywords": []
+        },
+        {
+          "prompt": "Ile małych lodowców ma masyw Kenia?",
+          "type": "single",
+          "options": [
+            "11",
+            "1",
+            "50",
+            "200"
+          ],
+          "correct": [
+            0
+          ]
+        },
+        {
+          "prompt": "Czym przyciąga turystów kenijskie wybrzeże?",
+          "type": "open",
+          "answers": [
+            "Ciepłym oceanem, piaszczystymi plażami i rafami koralowymi"
+          ],
+          "keywords": [
+            "plaże",
+            "rafy"
+          ]
+        },
+        {
+          "prompt": "Ile mniej więcej grup etnicznych mieszka w Kenii?",
+          "type": "single",
+          "options": [
+            "Około 200",
+            "Około 500",
+            "3",
+            "Około 30"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Jaka jest najbardziej znana grupa etniczna Kenii?",
+          "type": "single",
+          "options": [
+            "Zulusi",
+            "Masajowie",
+            "Berberowie",
+            "Mursi"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Jaki tryb życia prowadzą Masajowie i z czym jest związany?",
+          "type": "open",
+          "answers": [
+            "Półkoczowniczy, związany z chowem bydła"
+          ],
+          "keywords": [
+            "półkoczowniczy",
+            "bydła"
+          ]
+        },
+        {
+          "prompt": "Jak nazywa się taniec Masajów, w którym wojownicy wysoko skaczą?",
+          "type": "open",
+          "answers": [
+            "adumu"
+          ],
+          "keywords": []
+        },
+        {
+          "prompt": "Które obiekty z Kenii są na liście UNESCO?",
+          "type": "multi",
+          "options": [
+            "Święte gaje kaya",
+            "Piramidy w Gizie",
+            "Miasto Lamu",
+            "Fort Jesus w Mombasie"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Kto zbudował w XVI wieku Fort Jesus?",
+          "type": "single",
+          "options": [
+            "Brytyjczycy",
+            "Arabowie",
+            "Portugalczycy",
+            "Francuzi"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Z czego słynie Lamu?",
+          "type": "multi",
+          "options": [
+            "Brak aut",
+            "Wieżowce",
+            "Liczne meczety",
+            "Domy z koralowców"
+          ],
+          "correct": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "prompt": "Gdzie w Nairobi doszło w 2013 r. do zamachu?",
+          "type": "single",
+          "options": [
+            "W Forcie Jesus",
+            "Na lotnisku",
+            "W centrum handlowym Westgate Mall",
+            "W Masai Mara"
+          ],
+          "correct": [
+            2
+          ]
+        },
+        {
+          "prompt": "Ilu turystów odwiedziło Afrykę w 2019 r.?",
+          "type": "single",
+          "options": [
+            "200 mln",
+            "72 mln",
+            "15 mln",
+            "5 mln"
+          ],
+          "correct": [
+            1
+          ]
+        },
+        {
+          "prompt": "Którą część Afryki wybiera około połowa turystów?",
+          "type": "single",
+          "options": [
+            "Zachodnią",
+            "Południową",
+            "Środkową",
+            "Północną"
+          ],
+          "correct": [
+            3
+          ]
+        },
+        {
+          "prompt": "Które kraje północnej Afryki są popularne wśród turystów?",
+          "type": "multi",
+          "options": [
+            "Tunezja",
+            "Maroko",
+            "Czad",
+            "Egipt"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Co przyciąga turystów do północnej Afryki?",
+          "type": "multi",
+          "options": [
+            "Architektura arabska",
+            "Niskie ceny",
+            "Lodowce i skocznie",
+            "Zabytki starożytności",
+            "Plaże i rafy koralowe"
+          ],
+          "correct": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "prompt": "Które kraje Afryki Wschodniej turyści odwiedzają najczęściej?",
+          "type": "multi",
+          "options": [
+            "Kenia",
+            "Uganda",
+            "Libia",
+            "Tanzania"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "prompt": "Które regiony Afryki turyści odwiedzają najrzadziej i dlaczego?",
+          "type": "open",
+          "answers": [
+            "Zachodnią i Środkową, przez konflikty zbrojne i choroby"
+          ],
+          "keywords": [
+            "zachodnią",
+            "środkową",
+            "konflikty"
+          ]
+        },
+        {
+          "prompt": "Jakie są bariery rozwoju turystyki w Afryce?",
+          "type": "multi",
+          "options": [
+            "Przestępczość",
+            "Konflikty i terroryzm",
+            "Brak atrakcji",
+            "Słaba infrastruktura turystyczna",
+            "Choroby, np. HIV i ebola"
+          ],
+          "correct": [
+            0,
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}
